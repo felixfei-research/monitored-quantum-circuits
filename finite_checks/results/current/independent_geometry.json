@@ -1,0 +1,311 @@
+{
+  "status": "All finite diagnostics passed; no all-size theorem is certified by computation alone.",
+  "python": "3.12.14",
+  "dependencies": "Python standard library only",
+  "geometry_counts": {
+    "A": 57,
+    "B_full": 57,
+    "B_shifted": 57
+  },
+  "original_bounded_face_sizes": {
+    "A": [
+      3,
+      4,
+      5
+    ],
+    "B_full": [
+      3,
+      4,
+      5
+    ],
+    "B_shifted": [
+      3,
+      4,
+      5
+    ]
+  },
+  "contour_cases": [
+    {
+      "L": 4,
+      "T": 4,
+      "shifted_first": false,
+      "bottom_dummy_chain": false,
+      "gate_count": 6,
+      "spin_assignments": 64,
+      "compatible_contours": 12,
+      "real_crossing_histogram": {
+        "2": 2,
+        "4": 10
+      },
+      "exact_cylinder_partition": true,
+      "all_cut_sides_correct": true,
+      "maximum_length_minus_three_times_real": 0
+    },
+    {
+      "L": 4,
+      "T": 4,
+      "shifted_first": true,
+      "bottom_dummy_chain": false,
+      "gate_count": 6,
+      "spin_assignments": 64,
+      "compatible_contours": 12,
+      "real_crossing_histogram": {
+        "2": 4,
+        "3": 4,
+        "4": 2,
+        "6": 2
+      },
+      "exact_cylinder_partition": true,
+      "all_cut_sides_correct": true,
+      "maximum_length_minus_three_times_real": 0
+    },
+    {
+      "L": 4,
+      "T": 5,
+      "shifted_first": false,
+      "bottom_dummy_chain": false,
+      "gate_count": 8,
+      "spin_assignments": 256,
+      "compatible_contours": 16,
+      "real_crossing_histogram": {
+        "2": 4,
+        "4": 10,
+        "6": 2
+      },
+      "exact_cylinder_partition": true,
+      "all_cut_sides_correct": true,
+      "maximum_length_minus_three_times_real": 0
+    },
+    {
+      "L": 4,
+      "T": 5,
+      "shifted_first": true,
+      "bottom_dummy_chain": false,
+      "gate_count": 7,
+      "spin_assignments": 128,
+      "compatible_contours": 22,
+      "real_crossing_histogram": {
+        "2": 2,
+        "4": 6,
+        "5": 8,
+        "6": 4,
+        "8": 2
+      },
+      "exact_cylinder_partition": true,
+      "all_cut_sides_correct": true,
+      "maximum_length_minus_three_times_real": 0
+    },
+    {
+      "L": 6,
+      "T": 4,
+      "shifted_first": false,
+      "bottom_dummy_chain": false,
+      "gate_count": 10,
+      "spin_assignments": 1024,
+      "compatible_contours": 44,
+      "real_crossing_histogram": {
+        "3": 12,
+        "5": 14,
+        "7": 8,
+        "9": 6,
+        "11": 4
+      },
+      "exact_cylinder_partition": true,
+      "all_cut_sides_correct": true,
+      "maximum_length_minus_three_times_real": 0
+    },
+    {
+      "L": 6,
+      "T": 4,
+      "shifted_first": true,
+      "bottom_dummy_chain": false,
+      "gate_count": 10,
+      "spin_assignments": 1024,
+      "compatible_contours": 48,
+      "real_crossing_histogram": {
+        "3": 4,
+        "4": 12,
+        "5": 8,
+        "6": 8,
+        "7": 10,
+        "8": 4,
+        "9": 2
+      },
+      "exact_cylinder_partition": true,
+      "all_cut_sides_correct": true,
+      "maximum_length_minus_three_times_real": 0
+    },
+    {
+      "L": 6,
+      "T": 6,
+      "shifted_first": false,
+      "bottom_dummy_chain": false,
+      "gate_count": 15,
+      "spin_assignments": 32768,
+      "compatible_contours": 344,
+      "real_crossing_histogram": {
+        "3": 6,
+        "5": 34,
+        "7": 78,
+        "9": 80,
+        "11": 64,
+        "13": 46,
+        "15": 28,
+        "17": 8
+      },
+      "exact_cylinder_partition": true,
+      "all_cut_sides_correct": true,
+      "maximum_length_minus_three_times_real": 0
+    },
+    {
+      "L": 6,
+      "T": 6,
+      "shifted_first": true,
+      "bottom_dummy_chain": false,
+      "gate_count": 15,
+      "spin_assignments": 32768,
+      "compatible_contours": 384,
+      "real_crossing_histogram": {
+        "3": 4,
+        "5": 14,
+        "6": 36,
+        "7": 38,
+        "8": 48,
+        "9": 58,
+        "10": 36,
+        "11": 68,
+        "12": 24,
+        "13": 34,
+        "14": 16,
+        "15": 6,
+        "17": 2
+      },
+      "exact_cylinder_partition": true,
+      "all_cut_sides_correct": true,
+      "maximum_length_minus_three_times_real": 0
+    },
+    {
+      "L": 8,
+      "T": 3,
+      "shifted_first": false,
+      "bottom_dummy_chain": false,
+      "gate_count": 11,
+      "spin_assignments": 2048,
+      "compatible_contours": 20,
+      "real_crossing_histogram": {
+        "2": 4,
+        "4": 16
+      },
+      "exact_cylinder_partition": true,
+      "all_cut_sides_correct": true,
+      "maximum_length_minus_three_times_real": 0
+    },
+    {
+      "L": 8,
+      "T": 3,
+      "shifted_first": true,
+      "bottom_dummy_chain": false,
+      "gate_count": 10,
+      "spin_assignments": 1024,
+      "compatible_contours": 28,
+      "real_crossing_histogram": {
+        "3": 8,
+        "4": 4,
+        "5": 8,
+        "6": 4,
+        "7": 4
+      },
+      "exact_cylinder_partition": true,
+      "all_cut_sides_correct": true,
+      "maximum_length_minus_three_times_real": 0
+    },
+    {
+      "L": 4,
+      "T": 4,
+      "shifted_first": false,
+      "bottom_dummy_chain": true,
+      "gate_count": 6,
+      "spin_assignments": 64,
+      "compatible_contours": 18,
+      "real_crossing_histogram": {
+        "2": 2,
+        "4": 10,
+        "6": 4,
+        "8": 2
+      },
+      "exact_cylinder_partition": true,
+      "all_cut_sides_correct": true,
+      "maximum_length_minus_three_times_real": 0
+    },
+    {
+      "L": 6,
+      "T": 4,
+      "shifted_first": false,
+      "bottom_dummy_chain": true,
+      "gate_count": 10,
+      "spin_assignments": 1024,
+      "compatible_contours": 102,
+      "real_crossing_histogram": {
+        "3": 12,
+        "5": 20,
+        "7": 26,
+        "9": 22,
+        "11": 16,
+        "13": 6
+      },
+      "exact_cylinder_partition": true,
+      "all_cut_sides_correct": true,
+      "maximum_length_minus_three_times_real": 0
+    },
+    {
+      "L": 6,
+      "T": 6,
+      "shifted_first": false,
+      "bottom_dummy_chain": true,
+      "gate_count": 15,
+      "spin_assignments": 32768,
+      "compatible_contours": 884,
+      "real_crossing_histogram": {
+        "3": 6,
+        "5": 34,
+        "7": 96,
+        "9": 144,
+        "11": 180,
+        "13": 178,
+        "15": 134,
+        "17": 78,
+        "19": 30,
+        "21": 4
+      },
+      "exact_cylinder_partition": true,
+      "all_cut_sides_correct": true,
+      "maximum_length_minus_three_times_real": 0
+    },
+    {
+      "L": 8,
+      "T": 3,
+      "shifted_first": false,
+      "bottom_dummy_chain": true,
+      "gate_count": 11,
+      "spin_assignments": 2048,
+      "compatible_contours": 102,
+      "real_crossing_histogram": {
+        "2": 4,
+        "4": 20,
+        "6": 16,
+        "8": 22,
+        "10": 20,
+        "12": 14,
+        "14": 4,
+        "16": 2
+      },
+      "exact_cylinder_partition": true,
+      "all_cut_sides_correct": true,
+      "maximum_length_minus_three_times_real": 0
+    }
+  ],
+  "total_exhaustive_spin_assignments": 107072,
+  "exact_integer_min_cut_instances": 171,
+  "min_cut_value": "L/2 in every tested graph",
+  "bell_swap_lengths": "Every even L from 2 to 512; both first-layer parities"
+}

@@ -1,0 +1,59 @@
+{
+  "endpoints": [
+    {
+      "id": "spectrum",
+      "manuscript_label": "sc:thm:spectral / sc:spectrum",
+      "theorem": "Research.QuantumPRLSpectrum.haar_spectral_theorem"
+    },
+    {
+      "id": "spectrum_numeric",
+      "manuscript_label": "sc:spectrum",
+      "theorem": "Research.QuantumPRLSpectrum.haar_numerical_spectrum"
+    },
+    {
+      "id": "renyi",
+      "manuscript_label": "sc:thm:spectral / sc:renyi",
+      "theorem": "Research.QuantumPRLRenyi.haar_renyi_volume_law"
+    },
+    {
+      "id": "von_neumann",
+      "manuscript_label": "sc:cor:vn / sc:eq:main",
+      "theorem": "Research.QuantumPRLRenyi.haar_vonNeumann_explicit"
+    },
+    {
+      "id": "memory",
+      "manuscript_label": "sc:thm:memory / sc:fidelity / sc:diamond",
+      "theorem": "Research.QuantumTemporalSelection.exists_full_rate_memory_encoder"
+    },
+    {
+      "id": "decoder_causality",
+      "manuscript_label": "sc:thm:memory decoder prefix dependence",
+      "theorem": "Research.QuantumPrefixCausality.observed_decoderMap_prefix_congr"
+    },
+    {
+      "id": "purification",
+      "manuscript_label": "sc:thm:purification / sc:purification",
+      "theorem": "Research.QuantumPRLPurification.literal_mixed_entropy_horizon"
+    }
+  ],
+  "supporting_interfaces": [
+    "Research.HaarFourthMoment.haar_fourth_moment",
+    "Research.ChoiHilbertNorm.centeredChoi_covariance_sq",
+    "Research.ChoiHilbertNorm.centered_hs_norm_constant_iff",
+    "Research.HaarCompression.haarCompression_hs_bound",
+    "Research.BrickworkMasks.raw_to_effective_mask_mass",
+    "Research.BrickworkMasks.intervalLength_one_or_two",
+    "Research.QuantumWallExpansion.complete_compressed_wall_expansion",
+    "Research.QuantumTemporalMaskAverage.rawMaskMean_bound",
+    "Research.QuantumRawInstrument.literalCircuitKraus_repeated",
+    "Research.QuantumRawInstrument.literalCircuitKraus_inconsistent",
+    "Research.QuantumRawObservables.literal_record_sum_exact",
+    "Research.QuantumTemporalBorn.temporal_contraction_eq_reference",
+    "Research.QuantumSpatialBorn.spatial_contraction_eq_physical_marginal",
+    "Research.QuantumTemporalEncoderAverage.original_terminal_mean_eq_rawMaskMean",
+    "Research.QuantumTemporalEncoderAverage.original_terminal_mean_bound",
+    "Research.QuantumRawMixedState.rawMixedDensity_eq_physicalMarginal",
+    "Research.QuantumEntropyHit.entropyHitProbability_le_referenceHitProbability"
+  ],
+  "scope": "Canonical Haar circuit only. Exact-design, covariance-dominated and Clifford extensions are outside this certification."
+}

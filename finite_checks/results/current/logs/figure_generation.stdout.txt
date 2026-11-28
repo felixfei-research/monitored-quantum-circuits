@@ -1,0 +1,11 @@
+{
+  "created": [
+    "unified_boundaries.pdf",
+    "unified_boundaries.svg",
+    "unified_boundaries.png"
+  ],
+  "spatial_real_crossings": 4,
+  "temporal_real_crossings": 8,
+  "spatial_all_crossings": 6,
+  "temporal_all_crossings": 13
+}

@@ -1,0 +1,70 @@
+{
+  "cases": [
+    {
+      "q": 2,
+      "length": 4,
+      "depth": 4,
+      "gates": 6,
+      "raw_measurements": 9,
+      "effective_measurements": 6,
+      "compatible_outcome_strings": 64,
+      "amplitude_error": 1.4895204919483639e-15,
+      "restored_probability_error": 9.71445146547012e-17,
+      "total_born": 0.9999999999999986,
+      "total_restored": 0.9999999999999981,
+      "inconsistent_histories_checked": 3,
+      "inconsistent_history_norm": 0.0,
+      "endpoint_interval_lengths": [
+        2
+      ]
+    },
+    {
+      "q": 3,
+      "length": 4,
+      "depth": 3,
+      "gates": 5,
+      "raw_measurements": 6,
+      "effective_measurements": 5,
+      "compatible_outcome_strings": 243,
+      "amplitude_error": 9.930136612989092e-16,
+      "restored_probability_error": 2.7755575615628914e-17,
+      "total_born": 1.0000000000000007,
+      "total_restored": 1.0000000000000016,
+      "inconsistent_histories_checked": 1,
+      "inconsistent_history_norm": 0.0,
+      "endpoint_interval_lengths": [
+        1,
+        2
+      ]
+    },
+    {
+      "q": 2,
+      "length": 6,
+      "depth": 3,
+      "gates": 8,
+      "raw_measurements": 6,
+      "effective_measurements": 4,
+      "compatible_outcome_strings": 16,
+      "amplitude_error": 1.1157603309187458e-15,
+      "restored_probability_error": 3.3306690738754696e-16,
+      "total_born": 1.0000000000000002,
+      "total_restored": 0.9999999999999976,
+      "inconsistent_histories_checked": 2,
+      "inconsistent_history_norm": 0.0,
+      "endpoint_interval_lengths": [
+        1,
+        2
+      ]
+    }
+  ],
+  "constants": {
+    "gamma_upper": "257/256",
+    "theta_upper": "797805871/1073741824",
+    "theta_float": 0.7430146178230643,
+    "epsilon_bound_L128": "1/32",
+    "entropy_in_ln2L_at_L128": "5/256",
+    "claimed_entropy_in_ln2L": "1/64",
+    "all_larger_L": "monotone elementary bounds"
+  },
+  "purpose": "Finite normalization diagnostics, not a numerical proof of the theorem."
+}

@@ -1,0 +1,4 @@
+$ git -C /workspace/scratch/88435b3d0647/partial_lean/.lake/packages/mathlib rev-parse HEAD
+f897ebcf72cd16f89ab4577d0c826cd14afaafc7
+
+EXIT_CODE=0

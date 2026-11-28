@@ -1,0 +1,58 @@
+{
+  "generated_utc": "2026-11-27T21:31:36.512073+00:00",
+  "generator_sha256": "b74c0ef004eec374c399a0cfd7e47de05771c7af7449e4ef5e9aeff98abcac09",
+  "exit_code": 0,
+  "stderr_bytes": 0,
+  "elapsed_seconds": 1.318384,
+  "pdf_points": [
+    511.2,
+    216
+  ],
+  "minimum_base_font_points": 8,
+  "rendered_pdf_preview_visually_reviewed": true,
+  "unchanged_png_after_logging_run": true,
+  "qa_tools": [
+    {
+      "tool": "pdfinfo",
+      "exit_code": 0,
+      "stderr_bytes": 0
+    },
+    {
+      "tool": "pdffonts",
+      "exit_code": 0,
+      "stderr_bytes": 0
+    },
+    {
+      "tool": "pdf_render",
+      "exit_code": 0,
+      "stderr_bytes": 0
+    }
+  ],
+  "outputs": [
+    {
+      "path": "figures/unified_boundaries.pdf",
+      "bytes": 31006,
+      "sha256": "e56148f841d17d886066a1b62f9fd5d55ca7da4d4f483ca759b2c6ef07be0495"
+    },
+    {
+      "path": "figures/unified_boundaries.svg",
+      "bytes": 56313,
+      "sha256": "7dee5cbb69f0682f5eb6916e643525e1b1e127e7d315af3297427959774b9d75"
+    },
+    {
+      "path": "figures/unified_boundaries.png",
+      "bytes": 158190,
+      "sha256": "3f31b4ce89f9bc0a730aff1f577145ff75821f5e9d25dee51ec4eb6c8ae912a9"
+    },
+    {
+      "path": "figures/unified_boundaries_geometry.json",
+      "bytes": 27819,
+      "sha256": "e532be51d8107ce4a92d093bd66d4f1861dde6ccd280065f578ac4a3ee620781"
+    },
+    {
+      "path": "figures/unified_boundaries_pdf_preview.png",
+      "bytes": 76043,
+      "sha256": "1d13f2d2d89134e5f0bfbe6def7981ff844ebb17099d524be367cfe496a44f84"
+    }
+  ]
+}

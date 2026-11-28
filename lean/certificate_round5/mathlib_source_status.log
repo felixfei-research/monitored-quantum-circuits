@@ -1,0 +1,3 @@
+$ git -C /workspace/scratch/88435b3d0647/partial_lean/.lake/packages/mathlib status --short --untracked-files=no
+
+EXIT_CODE=0

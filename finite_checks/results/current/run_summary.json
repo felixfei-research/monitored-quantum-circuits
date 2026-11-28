@@ -1,0 +1,77 @@
+{
+  "purpose": "Final-publication replay of existing checks from unchanged copies",
+  "started_utc": "2026-11-27T21:28:00.661422+00:00",
+  "python_executable": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "dependencies": {
+    "numpy": "2.3.5",
+    "sympy": "1.14.0",
+    "matplotlib": "3.10.8"
+  },
+  "pythonhashseed": "0",
+  "runner_sha256": "34b72f8908f683684b2818f2b8a3016b8ab90a6c18b2b1af2df7822518185a43",
+  "interpretation": "Finite diagnostics support the analytic proofs; they do not prove all-size theorems.",
+  "original_results_preserved": true,
+  "runs": [
+    {
+      "name": "supplied_graph",
+      "source": "verification/sources/monitored_graph_checks.py",
+      "source_sha256": "7914a48c28264f51a39ded90823cf2c0702b7099033cb6ca60f6f342209a0ee1",
+      "exit_code": 0,
+      "elapsed_seconds": 0.380084,
+      "stdout": "results/current/supplied_graph.json",
+      "stdout_sha256": "66a424507a0003a0ee8a09c3e7d92a708b27a6dee3210be8af7e39194a89dbdd",
+      "stderr": "results/current/logs/supplied_graph.stderr.txt",
+      "stderr_bytes": 0
+    },
+    {
+      "name": "supplied_born_entropy",
+      "source": "verification/sources/monitored_born_entropy_checks.py",
+      "source_sha256": "6369e0a27db69baeb040a894293971de5037b708bc0ff92b4628d394f6a7063a",
+      "exit_code": 0,
+      "elapsed_seconds": 0.451695,
+      "stdout": "results/current/supplied_born_entropy.json",
+      "stdout_sha256": "192d18f1fe759a2172d93d9abd17194af52a33593a2a3101d657ec98551ded70",
+      "stderr": "results/current/logs/supplied_born_entropy.stderr.txt",
+      "stderr_bytes": 0
+    },
+    {
+      "name": "independent_exact",
+      "source": "verification/sources/independent_exact_checks.py",
+      "source_sha256": "2223c66d58f115ca414ddb25c1eb8523d6bee55c8a96f2899bf41113cab0c58b",
+      "exit_code": 0,
+      "elapsed_seconds": 3.108434,
+      "stdout": "results/current/independent_exact.json",
+      "stdout_sha256": "d1eb4a0bb85b4ced91827a908d51fc88c011dcd2dcf0876cf273f06b2b7ee5d9",
+      "stderr": "results/current/logs/independent_exact.stderr.txt",
+      "stderr_bytes": 0
+    },
+    {
+      "name": "independent_geometry",
+      "source": "verification/sources/independent_geometry_checks.py",
+      "source_sha256": "a38567a0eb02599695cf2be3a076a4ea5e38c449eabf509311d0d33d4116156a",
+      "exit_code": 0,
+      "elapsed_seconds": 4.971904,
+      "stdout": "results/current/independent_geometry.json",
+      "stdout_sha256": "160fbeef15b3f8b2b8a341aa5611c8620ba4bbac20ba87f9044b302760e512cb",
+      "stderr": "results/current/logs/independent_geometry.stderr.txt",
+      "stderr_bytes": 0
+    },
+    {
+      "name": "temporal_geometry",
+      "source": "verification/temporal/temporal_geometry_check.py",
+      "source_sha256": "2b6d5f373eb8c4859936c4e19a525abde48e0d0c40c19579a6afc748402851df",
+      "exit_code": 0,
+      "elapsed_seconds": 2.256519,
+      "stdout": "results/current/temporal_geometry.json",
+      "stdout_sha256": "c2802911ff9fdb34a19c67135281b3d3ce60841632dbb8d25b628a28fab30771",
+      "stderr": "results/current/logs/temporal_geometry.stderr.txt",
+      "stderr_bytes": 0,
+      "full_result": "results/current/temporal_geometry_full.json",
+      "full_result_sha256": "03d0c950962fd17a5cd15fc273ffd3548d08023b203a2171ebb99c0bc3b60503"
+    }
+  ],
+  "completed_utc": "2026-11-27T21:28:11.847041+00:00",
+  "all_passed": true
+}

@@ -1,0 +1,73 @@
+{
+  "L": 8,
+  "T": 4,
+  "gate_vertices": 14,
+  "real_wires": 28,
+  "boundary_dummy_edges": 10,
+  "bounded_faces": 17,
+  "triangles": 28,
+  "selected_interface_real_crossings": 4,
+  "selected_interface_all_crossings": 6,
+  "crossed_edges": [
+    [
+      [
+        5,
+        3
+      ],
+      [
+        5,
+        4
+      ]
+    ],
+    [
+      [
+        4,
+        3
+      ],
+      [
+        5,
+        3
+      ]
+    ],
+    [
+      [
+        3,
+        2
+      ],
+      [
+        4,
+        3
+      ]
+    ],
+    [
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        2
+      ]
+    ],
+    [
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    [
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        4
+      ]
+    ]
+  ]
+}

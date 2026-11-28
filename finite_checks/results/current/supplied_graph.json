@@ -1,0 +1,40 @@
+{
+  "planar_graphs_checked": 180,
+  "original_bounded_face_sizes": [
+    3,
+    4,
+    5
+  ],
+  "exhaustive_walls": [
+    {
+      "L": 4,
+      "T": 4,
+      "gate_count": 6,
+      "spin_assignments": 64,
+      "wall_classes": 16,
+      "minimum_real_crossings": 2,
+      "every_class_is_exact_cylinder": true
+    },
+    {
+      "L": 6,
+      "T": 3,
+      "gate_count": 8,
+      "spin_assignments": 256,
+      "wall_classes": 40,
+      "minimum_real_crossings": 3,
+      "every_class_is_exact_cylinder": true
+    },
+    {
+      "L": 6,
+      "T": 4,
+      "gate_count": 10,
+      "spin_assignments": 1024,
+      "wall_classes": 130,
+      "minimum_real_crossings": 3,
+      "every_class_is_exact_cylinder": true
+    }
+  ],
+  "theta_squared_exact": "42728274168459453550815084544/79228162458924105385300197375",
+  "theta_less_than_three_quarters": true,
+  "prefactor_16_gamma4_over_1_minus_theta_less_than_65": true
+}

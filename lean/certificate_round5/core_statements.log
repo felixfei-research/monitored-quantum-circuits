@@ -1,0 +1,349 @@
+$ lake env lean CoreStatements.lean
+@Research.QuantumPRLSpectrum.haar_spectral_theorem : ∀ {n T q : ℕ}
+  [inst : MeasurableSpace ↥(Matrix.unitaryGroup (Research.HaarChoiCore.Pair q) ℂ)]
+  [inst_1 : BorelSpace ↥(Matrix.unitaryGroup (Research.HaarChoiCore.Pair q) ℂ)] (hn : 2 ≤ n) (hT : n ≤ T) (hq : 256 ≤ q)
+  {p : ℝ},
+  0 ≤ p →
+    p ≤ 1 / 64 →
+      ∀ (α : Fin (2 * n) → Fin q → ℂ),
+        (∀ (i : Fin (2 * n)), ∑ a, Complex.normSq (α i a) = 1) →
+          ∀ {R : ℕ},
+            1 ≤ R →
+              R ≤ q ^ n →
+                ∑ η,
+                    Research.TemporalCore.maskMass (fun x => p) η *
+                      Research.QuantumSpatialRawSpectrum.rawSpectralMean Research.QuantumUnitaryHaar.normalizedHaar ⋯ ⋯
+                        ⋯ α η R ≤
+                  Min.min 1 (Research.Constants.B (↑q) p * (↑R * Research.Constants.theta (↑q) p ^ (2 * n)) ^ (1 / 3))
+'Research.QuantumPRLSpectrum.haar_spectral_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Research.QuantumPRLSpectrum.haar_numerical_spectrum : ∀ {n T q : ℕ}
+  [inst : MeasurableSpace ↥(Matrix.unitaryGroup (Research.HaarChoiCore.Pair q) ℂ)]
+  [inst_1 : BorelSpace ↥(Matrix.unitaryGroup (Research.HaarChoiCore.Pair q) ℂ)] (hn : 2 ≤ n) (hT : n ≤ T) (hq : 256 ≤ q)
+  {p : ℝ},
+  0 ≤ p →
+    p ≤ 1 / 64 →
+      ∀ (α : Fin (2 * n) → Fin q → ℂ),
+        (∀ (i : Fin (2 * n)), ∑ a, Complex.normSq (α i a) = 1) →
+          ∀ {R : ℕ},
+            1 ≤ R →
+              R ≤ q ^ n →
+                ∑ η,
+                    Research.TemporalCore.maskMass (fun x => p) η *
+                      Research.QuantumSpatialRawSpectrum.rawSpectralMean Research.QuantumUnitaryHaar.normalizedHaar ⋯ ⋯
+                        ⋯ α η R ≤
+                  Min.min 1 (66 * (↑R * (3 / 4) ^ (2 * n)) ^ (1 / 3))
+'Research.QuantumPRLSpectrum.haar_numerical_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Research.QuantumPRLRenyi.haar_renyi_volume_law : ∀ {n T q : ℕ}
+  [inst : MeasurableSpace ↥(Matrix.unitaryGroup (Research.HaarChoiCore.Pair q) ℂ)]
+  [inst_1 : BorelSpace ↥(Matrix.unitaryGroup (Research.HaarChoiCore.Pair q) ℂ)] (hn : 2 ≤ n) (hT : n ≤ T) (hq : 256 ≤ q)
+  {p : ℝ},
+  0 ≤ p →
+    p ≤ 1 / 64 →
+      ∀ (α : Fin (2 * n) → Fin q → ℂ),
+        (∀ (i : Fin (2 * n)), ∑ a, Complex.normSq (α i a) = 1) →
+          ∀ {β : ENNReal},
+            0 < β →
+              Real.log (4 / 3) / 3 * ↑(2 * n) - Real.log 66 ≤
+                ∑ η,
+                  Research.TemporalCore.maskMass (fun x => p) η *
+                    Research.QuantumPRLRenyi.rawRenyiMean Research.QuantumUnitaryHaar.normalizedHaar ⋯ ⋯ ⋯ α η β
+'Research.QuantumPRLRenyi.haar_renyi_volume_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Research.QuantumPRLRenyi.haar_vonNeumann_explicit : ∀ {n T q : ℕ}
+  [inst : MeasurableSpace ↥(Matrix.unitaryGroup (Research.HaarChoiCore.Pair q) ℂ)]
+  [inst_1 : BorelSpace ↥(Matrix.unitaryGroup (Research.HaarChoiCore.Pair q) ℂ)] (hL : 128 ≤ 2 * n) (hT : n ≤ T)
+  (hq : 256 ≤ q) {p : ℝ},
+  0 ≤ p →
+    p ≤ 1 / 64 →
+      ∀ (α : Fin (2 * n) → Fin q → ℂ),
+        (∀ (i : Fin (2 * n)), ∑ a, Complex.normSq (α i a) = 1) →
+          Real.log 2 / 64 * ↑(2 * n) ≤
+            ∑ η,
+              Research.TemporalCore.maskMass (fun x => p) η *
+                Research.QuantumPRLRenyi.rawRenyiMean Research.QuantumUnitaryHaar.normalizedHaar ⋯ ⋯ ⋯ α η 1
+'Research.QuantumPRLRenyi.haar_vonNeumann_explicit' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Research.QuantumTemporalSelection.exists_full_rate_memory_encoder : ∀ {n q : ℕ} {p : ℝ},
+  256 ≤ q →
+    0 ≤ p →
+      p ≤ 1 / 64 →
+        ∀ (hL : 128 ≤ 2 * n),
+          ∃ E,
+            E.conjTranspose * E = 1 ∧
+              MeasureTheory.Integrable
+                  (fun x =>
+                    Research.ScheduleSelection.prefixMax (Research.QuantumMemoryRates.horizon (2 * n))
+                      (Research.QuantumTemporalSelection.recoveredInfidelity ⋯ ⋯ E ⟨0, ⋯⟩ x))
+                  (Research.QuantumTemporalSelection.circuitLaw n (Research.QuantumMemoryRates.horizon (2 * n)) q p) ∧
+                ∫ (x : Research.QuantumEncoderSelection.RawSchedule n (Research.QuantumMemoryRates.horizon (2 * n)) q),
+                      Research.ScheduleSelection.prefixMax (Research.QuantumMemoryRates.horizon (2 * n))
+                        (Research.QuantumTemporalSelection.recoveredInfidelity ⋯ ⋯ E ⟨0, ⋯⟩
+                          x) ∂Research.QuantumTemporalSelection.circuitLaw n
+                        (Research.QuantumMemoryRates.horizon (2 * n)) q p ≤
+                    Research.QuantumMemoryRates.epsilon (2 * n) ∧
+                  MeasureTheory.Integrable
+                      (fun x =>
+                        Research.ScheduleSelection.prefixMax (Research.QuantumMemoryRates.horizon (2 * n))
+                          (Research.QuantumTemporalSelection.recoveredHalfDiamond ⋯ ⋯ E ⟨0, ⋯⟩ x))
+                      (Research.QuantumTemporalSelection.circuitLaw n (Research.QuantumMemoryRates.horizon (2 * n)) q
+                        p) ∧
+                    ∫ (x :
+                        Research.QuantumEncoderSelection.RawSchedule n (Research.QuantumMemoryRates.horizon (2 * n)) q),
+                        Research.ScheduleSelection.prefixMax (Research.QuantumMemoryRates.horizon (2 * n))
+                          (Research.QuantumTemporalSelection.recoveredHalfDiamond ⋯ ⋯ E ⟨0, ⋯⟩
+                            x) ∂Research.QuantumTemporalSelection.circuitLaw n
+                          (Research.QuantumMemoryRates.horizon (2 * n)) q p ≤
+                      Research.QuantumMemoryRates.diamondRate (2 * n)
+'Research.QuantumTemporalSelection.exists_full_rate_memory_encoder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@Research.QuantumPrefixCausality.observed_decoderMap_prefix_congr : ∀ {n T q d : ℕ} (hn : 0 < n) (hT : 0 < T)
+  (E : Matrix (Fin (2 * n) → Fin q) (Fin d) ℂ) (i₀ : Fin d) (σ τ : Research.BrickworkMasks.Opportunity (2 * n) T → Bool)
+  (U V : Research.QuantumVertexRegister.GateIndex n T → ↥(Matrix.unitaryGroup (Research.HaarChoiCore.Pair q) ℂ)),
+  ∀ t ≤ T,
+    ∀ (h : Research.InstrumentTree.History (Research.QuantumRawInstrument.RawLayerLabel q σ) t)
+      (k : Research.InstrumentTree.History (Research.QuantumRawInstrument.RawLayerLabel q τ) t),
+      (∀ (g : Research.QuantumVertexRegister.GateIndex n T), ↑(↑g).1 < t → U g = V g) →
+        (∀ (j : Fin t) (i : Fin (2 * n)),
+            Research.QuantumPrefixCausality.historyLabels σ t h j i =
+              Research.QuantumPrefixCausality.historyLabels τ t k j i) →
+          Research.QuantumPolarDecoder.decoderMap
+              (Research.QuantumRecoveryTree.historyKraus E (Research.QuantumRawInstrument.rawLayerInstrument hn hT σ U)
+                t h)
+              i₀ =
+            Research.QuantumPolarDecoder.decoderMap
+              (Research.QuantumRecoveryTree.historyKraus E (Research.QuantumRawInstrument.rawLayerInstrument hn hT τ V)
+                t k)
+              i₀
+'Research.QuantumPrefixCausality.observed_decoderMap_prefix_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@Research.QuantumPRLPurification.literal_mixed_entropy_horizon : ∀ {n q : ℕ} {p : ℝ},
+  256 ≤ q →
+    0 ≤ p →
+      p ≤ 1 / 64 →
+        ∀ (hL : 128 ≤ 2 * n),
+          ∫ (x : Research.QuantumEncoderSelection.RawSchedule n (Research.QuantumMemoryRates.horizon (2 * n)) q),
+              Research.QuantumPRLPurification.mixedEntropyFailure ⋯ ⋯ x (Real.log 2 / 64 * ↑(2 * n))
+                (Research.QuantumMemoryRates.horizon
+                  (2 *
+                    n)) ∂Research.QuantumTemporalSelection.circuitLaw n (Research.QuantumMemoryRates.horizon (2 * n)) q
+                p ≤
+            3 * 2 ^ (-↑(2 * n) / 64)
+'Research.QuantumPRLPurification.literal_mixed_entropy_horizon' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@Research.HaarFourthMoment.haar_fourth_moment : ∀ {n : Type u_1} [inst : Fintype n] [inst_1 : DecidableEq n]
+  [inst_2 : MeasurableSpace ↥(Matrix.unitaryGroup n ℂ)] [BorelSpace ↥(Matrix.unitaryGroup n ℂ)]
+  (μ : MeasureTheory.Measure ↥(Matrix.unitaryGroup n ℂ)) [MeasureTheory.IsProbabilityMeasure μ] [μ.IsMulLeftInvariant],
+  2 ≤ Fintype.card n →
+    ∀ (a b c d e f g h : n),
+      ∫ (U : ↥(Matrix.unitaryGroup n ℂ)), ↑U a b * ↑U c d * Star.star (↑U e f) * Star.star (↑U g h) ∂μ =
+        ((if a = e ∧ c = g then
+              ↑(Fintype.card n) * Research.HaarFourthMoment.pairDelta b f d h -
+                Research.HaarFourthMoment.pairDelta b h d f
+            else 0) +
+            if a = g ∧ c = e then
+              ↑(Fintype.card n) * Research.HaarFourthMoment.pairDelta b h d f -
+                Research.HaarFourthMoment.pairDelta b f d h
+            else 0) /
+          (↑(Fintype.card n) * (↑(Fintype.card n) ^ 2 - 1))
+@Research.ChoiHilbertNorm.centeredChoi_covariance_sq : ∀ {q : ℕ}
+  [inst : MeasurableSpace ↥(Matrix.unitaryGroup (Research.HaarChoiCore.Pair q) ℂ)]
+  [BorelSpace ↥(Matrix.unitaryGroup (Research.HaarChoiCore.Pair q) ℂ)]
+  (μ : MeasureTheory.Measure ↥(Matrix.unitaryGroup (Research.HaarChoiCore.Pair q) ℂ))
+  [MeasureTheory.IsProbabilityMeasure μ] [μ.IsMulLeftInvariant],
+  2 ≤ q →
+    ∀
+      (X :
+        Matrix (Research.HaarChoiCore.Pair q × Research.HaarChoiCore.Pair q)
+          (Research.HaarChoiCore.Pair q × Research.HaarChoiCore.Pair q) ℂ),
+      ∫ (U : ↥(Matrix.unitaryGroup (Research.HaarChoiCore.Pair q) ℂ)),
+          Complex.normSq (Research.ChoiHilbertNorm.centeredChoi X U) ∂μ =
+        (↑q ^ 4 * Research.ChoiHilbertNorm.hsSq X -
+              ↑q ^ 2 *
+                (Research.ChoiHilbertNorm.hsSq (Research.ChoiHilbertNorm.leftTrace X) +
+                  Research.ChoiHilbertNorm.hsSq (Research.ChoiHilbertNorm.rightTrace X)) +
+            Complex.normSq X.trace) /
+          (↑q ^ 4 - 1)
+@Research.ChoiHilbertNorm.centered_hs_norm_constant_iff : ∀ {n : Type u_1} [inst : Fintype n] [inst_1 : DecidableEq n]
+  [inst_2 : MeasurableSpace ↥(Matrix.unitaryGroup n ℂ)] [BorelSpace ↥(Matrix.unitaryGroup n ℂ)]
+  (μ : MeasureTheory.Measure ↥(Matrix.unitaryGroup n ℂ)) [MeasureTheory.IsProbabilityMeasure μ] [μ.IsMulLeftInvariant],
+  2 ≤ Fintype.card n →
+    ∀ (C : ℝ),
+      (∀ (X : Matrix (n × n) (n × n) ℂ),
+          √(∫ (U : ↥(Matrix.unitaryGroup n ℂ)), Complex.normSq (Research.ChoiHilbertNorm.centered X U) ∂μ) ≤
+            C * √(Research.ChoiHilbertNorm.hsSq X)) ↔
+        ↑(Fintype.card n) / √(↑(Fintype.card n) ^ 2 - 1) ≤ C
+@Research.HaarCompression.haarCompression_hs_bound : ∀ {n : Type u_1} {m : Type u_2} [inst : Fintype n]
+  [inst_1 : Fintype m] [inst_2 : DecidableEq n] [inst_3 : DecidableEq m]
+  [inst_4 : MeasurableSpace ↥(Matrix.unitaryGroup n ℂ)] [BorelSpace ↥(Matrix.unitaryGroup n ℂ)]
+  (μ : MeasureTheory.Measure ↥(Matrix.unitaryGroup n ℂ)) [MeasureTheory.IsProbabilityMeasure μ] [μ.IsMulLeftInvariant],
+  2 ≤ Fintype.card n →
+    0 < Fintype.card m →
+      Fintype.card m ≤ Fintype.card n →
+        ∀ (P : Matrix m n ℂ),
+          P * P.conjTranspose = 1 →
+            ∀ (X : Matrix n n ℂ),
+              ∫ (U : ↥(Matrix.unitaryGroup n ℂ)),
+                  Research.ChoiHilbertNorm.hsSq (Research.HaarCompression.haarCompression P X U) ∂μ ≤
+                Research.ChoiHilbertNorm.hsSq X
+@Research.BrickworkMasks.raw_to_effective_mask_mass : ∀ {L T : ℕ} (p : ℝ) (η : Research.BrickworkMasks.Wire L T → Bool),
+  (∑ σ, if Research.BrickworkMasks.effectiveMask σ = η then Research.TemporalCore.maskMass (fun x => p) σ else 0) =
+    Research.TemporalCore.maskMass (Research.BrickworkMasks.edgeProbability p) η
+@Research.BrickworkMasks.intervalLength_one_or_two : ∀ {L T : ℕ} (e : Research.BrickworkMasks.Wire L T),
+  Research.BrickworkMasks.intervalLength e = 1 ∨ Research.BrickworkMasks.intervalLength e = 2
+@Research.QuantumWallExpansion.complete_compressed_wall_expansion : ∀ {n T q : ℕ} {D : Type} [inst : Fintype D]
+  [inst_1 : DecidableEq D],
+  2 ≤ n →
+    ∀ (hT : 2 ≤ T) (labels : Research.BrickworkGeometry.RealEdge (2 * n) T → Option (Fin q))
+      (P : Matrix D (Fin (2 * n) → Fin q) ℂ)
+      (U : Research.QuantumVertexRegister.GateIndex n T → ↥(Matrix.unitaryGroup (Research.HaarChoiCore.Pair q) ℂ))
+      (V : ↥(Matrix.unitaryGroup (Fin (2 * n) → Fin q) ℂ)),
+      Research.HaarCompression.haarCompression P
+          ((Research.QuantumCylinderNetwork.contractionMultilinear
+              (Research.QuantumCylinderNetwork.graphCoefficient ⋯ labels))
+            fun g => Research.HaarChoiCore.choiEffect ↑(U g))
+          V =
+        ∑ J, (-1) ^ ((↑J).card + 1) • Research.QuantumWallExpansion.compressedFamilyTerm ⋯ labels P U V ↑J
+@Research.QuantumTemporalMaskAverage.rawMaskMean_bound : ∀ {n T q : ℕ} {D : Type} [inst : Fintype D]
+  [inst_1 : DecidableEq D] [inst_2 : MeasurableSpace ↥(Matrix.unitaryGroup (Research.HaarChoiCore.Pair q) ℂ)]
+  [BorelSpace ↥(Matrix.unitaryGroup (Research.HaarChoiCore.Pair q) ℂ)]
+  [inst_4 : MeasurableSpace ↥(Matrix.unitaryGroup (Fin (2 * n) → Fin q) ℂ)]
+  [BorelSpace ↥(Matrix.unitaryGroup (Fin (2 * n) → Fin q) ℂ)]
+  (μ : MeasureTheory.Measure ↥(Matrix.unitaryGroup (Research.HaarChoiCore.Pair q) ℂ))
+  [MeasureTheory.IsProbabilityMeasure μ] [μ.IsMulLeftInvariant]
+  (ν : MeasureTheory.Measure ↥(Matrix.unitaryGroup (Fin (2 * n) → Fin q) ℂ)) [MeasureTheory.IsProbabilityMeasure ν]
+  [ν.IsMulLeftInvariant],
+  2 ≤ n →
+    ∀ (hT : 2 ≤ T),
+      256 ≤ q →
+        ∀ {p : ℝ},
+          0 ≤ p →
+            p ≤ 1 / 64 →
+              0 < Fintype.card D →
+                Fintype.card D ≤ Fintype.card (Fin (2 * n) → Fin q) →
+                  ∀ (P : Matrix D (Fin (2 * n) → Fin q) ℂ),
+                    P * P.conjTranspose = 1 →
+                      Research.QuantumTemporalMaskAverage.rawMaskMean μ ν ⋯ p P ≤
+                        √↑(Fintype.card D) *
+                          (Real.exp
+                              (Research.Constants.K (↑q) p * (↑T + 1) * Research.Constants.theta (↑q) p ^ (2 * n)) -
+                            1)
+@Research.QuantumRawInstrument.literalCircuitKraus_repeated : ∀ {n T q : ℕ} (hn : 2 ≤ n) (hT : 0 < T),
+  0 < q →
+    ∀ (σ : Research.BrickworkMasks.Opportunity (2 * n) T → Bool) (r : Research.BrickworkRecords.EffectiveRecord q hT σ)
+      (U : Research.QuantumVertexRegister.GateIndex n T → ↥(Matrix.unitaryGroup (Research.HaarChoiCore.Pair q) ℂ)),
+      Research.QuantumRawInstrument.literalCircuitKraus ⋯ hT σ (Research.BrickworkRecords.repeatRecord hT σ r) U T =
+        Research.HaarChoiCore.networkKraus (Research.QuantumBrickworkChronology.circuitBasis ⋯ hT)
+          (Research.QuantumBrickworkChronology.circuitGates ⋯ hT U)
+          (Research.QuantumBrickworkChronology.circuitLabels ⋯ hT (Research.BrickworkRecords.effectiveLabels hT σ r))
+          (Fintype.card (Research.QuantumVertexRegister.GateIndex n T))
+@Research.QuantumRawInstrument.literalCircuitKraus_inconsistent : ∀ {n T q : ℕ} (hn : 2 ≤ n) (hT : 0 < T),
+  0 < q →
+    ∀ (σ : Research.BrickworkMasks.Opportunity (2 * n) T → Bool) (r : Research.BrickworkRecords.RawRecord q σ),
+      ¬Research.BrickworkRecords.Consistent hT σ r →
+        ∀ (U : Research.QuantumVertexRegister.GateIndex n T → ↥(Matrix.unitaryGroup (Research.HaarChoiCore.Pair q) ℂ)),
+          Research.QuantumRawInstrument.literalCircuitKraus ⋯ hT σ r U T = 0
+@Research.QuantumRawObservables.literal_record_sum_exact : ∀ {n T q : ℕ} {R : Type u_1} {V : Type u_2}
+  [inst : AddCommMonoid V] (hn : 2 ≤ n) (hT : 0 < T),
+  0 < q →
+    ∀ (σ : Research.BrickworkMasks.Opportunity (2 * n) T → Bool)
+      (U : Research.QuantumVertexRegister.GateIndex n T → ↥(Matrix.unitaryGroup (Research.HaarChoiCore.Pair q) ℂ))
+      (ψ : Matrix R (Fin (2 * n) → Fin q) ℂ) (F : Matrix R (Fin (2 * n) → Fin q) ℂ → V),
+      F 0 = 0 →
+        ∑ r, F (Research.QuantumRawLayerEvolution.literalLayerAmplitude ⋯ hT σ r U ψ T) =
+          ∑ r,
+            F
+              (Research.HaarChoiCore.physicalAmplitude (Research.QuantumBrickworkChronology.circuitBasis ⋯ hT)
+                (Research.QuantumBrickworkChronology.circuitGates ⋯ hT U)
+                (Research.QuantumBrickworkChronology.circuitLabels ⋯ hT
+                  (Research.BrickworkRecords.effectiveLabels hT σ r))
+                ψ (Fintype.card (Research.QuantumVertexRegister.GateIndex n T)))
+@Research.QuantumTemporalBorn.temporal_contraction_eq_reference : ∀ {n T q : ℕ} (hn : 0 < n) (hT : 0 < T),
+  0 < q →
+    ∀ (σ : Research.BrickworkMasks.Opportunity (2 * n) T → Bool) (r : Research.BrickworkRecords.EffectiveRecord q hT σ)
+      (U : Research.QuantumVertexRegister.GateIndex n T → ↥(Matrix.unitaryGroup (Research.HaarChoiCore.Pair q) ℂ)),
+      ((Research.QuantumCylinderNetwork.contractionMultilinear
+            (Research.QuantumCylinderNetwork.graphCoefficient hT (Research.BrickworkRecords.effectiveLabels hT σ r)))
+          fun g => Research.HaarChoiCore.choiEffect ↑(U g)) =
+        ↑q ^ Fintype.card (Research.BrickworkRecords.EffectiveMeasured hT σ) •
+          Research.BornConservation.reference (Research.QuantumTemporalBorn.physicalBellTrajectory hn hT σ r U)
+@Research.QuantumSpatialBorn.spatial_contraction_eq_physical_marginal : ∀ {n T q : ℕ} (hn : 0 < n) (hT : 0 < T)
+  (hq : 0 < q) (α : Fin (2 * n) → Fin q → ℂ) (labels : Research.BrickworkGeometry.RealEdge (2 * n) T → Option (Fin q))
+  (U : Research.QuantumVertexRegister.GateIndex n T → ↥(Matrix.unitaryGroup (Research.HaarChoiCore.Pair q) ℂ)),
+  ((Research.QuantumCylinderNetwork.contractionMultilinear
+        (Research.QuantumSpatialCoordinates.graphCoefficient hT hq α labels))
+      fun g => Research.HaarChoiCore.choiEffect ↑(U g)) =
+    ↑q ^
+        Research.HaarChoiCore.recordCount (Research.QuantumBrickworkChronology.circuitLabels hn hT labels)
+          (Fintype.card (Research.QuantumVertexRegister.GateIndex n T)) •
+      Research.QuantumInstrumentTransfer.physicalMarginal
+        (Research.QuantumSpatialBorn.physicalCutCoefficient hn hT hq α labels U)
+@Research.QuantumTemporalEncoderAverage.original_terminal_mean_eq_rawMaskMean : ∀ {n T q d : ℕ}
+  [inst : MeasurableSpace ↥(Matrix.unitaryGroup (Research.HaarChoiCore.Pair q) ℂ)]
+  [BorelSpace ↥(Matrix.unitaryGroup (Research.HaarChoiCore.Pair q) ℂ)]
+  [inst_2 : MeasurableSpace ↥(Matrix.unitaryGroup (Fin (2 * n) → Fin q) ℂ)]
+  [BorelSpace ↥(Matrix.unitaryGroup (Fin (2 * n) → Fin q) ℂ)]
+  [inst_4 : MeasurableSpace (Research.QuantumEncoderSelection.RawMask n T)]
+  [MeasurableSingletonClass (Research.QuantumEncoderSelection.RawMask n T)]
+  (μ : MeasureTheory.Measure ↥(Matrix.unitaryGroup (Research.HaarChoiCore.Pair q) ℂ))
+  [MeasureTheory.IsProbabilityMeasure μ] [μ.IsMulLeftInvariant]
+  (ν : MeasureTheory.Measure ↥(Matrix.unitaryGroup (Fin (2 * n) → Fin q) ℂ)) [MeasureTheory.IsProbabilityMeasure ν]
+  [ν.IsMulLeftInvariant] (hn : 2 ≤ n) (hT : 2 ≤ T),
+  256 ≤ q →
+    ∀ {p : ℝ},
+      0 ≤ p →
+        p ≤ 1 →
+          0 < d →
+            d ≤ Fintype.card (Fin (2 * n) → Fin q) →
+              ∀ (P : Matrix (Fin d) (Fin (2 * n) → Fin q) ℂ),
+                P * P.conjTranspose = 1 →
+                  ∫ (z :
+                      ↥(Matrix.unitaryGroup (Fin (2 * n) → Fin q) ℂ) ×
+                        Research.QuantumEncoderSelection.RawSchedule n T q),
+                      Research.QuantumEncoderSelection.rawMeanDeviation ⋯ ⋯ P z.1 z.2
+                        T ∂ν.prod (Research.QuantumRawMeasure.rawScheduleLaw μ p) =
+                    Research.QuantumTemporalMaskAverage.rawMaskMean μ ν ⋯ p P
+@Research.QuantumTemporalEncoderAverage.original_terminal_mean_bound : ∀ {n T q d : ℕ}
+  [inst : MeasurableSpace ↥(Matrix.unitaryGroup (Research.HaarChoiCore.Pair q) ℂ)]
+  [BorelSpace ↥(Matrix.unitaryGroup (Research.HaarChoiCore.Pair q) ℂ)]
+  [inst_2 : MeasurableSpace ↥(Matrix.unitaryGroup (Fin (2 * n) → Fin q) ℂ)]
+  [BorelSpace ↥(Matrix.unitaryGroup (Fin (2 * n) → Fin q) ℂ)]
+  [inst_4 : MeasurableSpace (Research.QuantumEncoderSelection.RawMask n T)]
+  [MeasurableSingletonClass (Research.QuantumEncoderSelection.RawMask n T)]
+  (μ : MeasureTheory.Measure ↥(Matrix.unitaryGroup (Research.HaarChoiCore.Pair q) ℂ))
+  [MeasureTheory.IsProbabilityMeasure μ] [μ.IsMulLeftInvariant]
+  (ν : MeasureTheory.Measure ↥(Matrix.unitaryGroup (Fin (2 * n) → Fin q) ℂ)) [MeasureTheory.IsProbabilityMeasure ν]
+  [ν.IsMulLeftInvariant] (hn : 2 ≤ n) (hT : 2 ≤ T),
+  256 ≤ q →
+    ∀ {p : ℝ},
+      0 ≤ p →
+        p ≤ 1 / 64 →
+          0 < d →
+            d ≤ Fintype.card (Fin (2 * n) → Fin q) →
+              ∀ (P : Matrix (Fin d) (Fin (2 * n) → Fin q) ℂ),
+                P * P.conjTranspose = 1 →
+                  ∫ (z :
+                      ↥(Matrix.unitaryGroup (Fin (2 * n) → Fin q) ℂ) ×
+                        Research.QuantumEncoderSelection.RawSchedule n T q),
+                      Research.QuantumEncoderSelection.rawMeanDeviation ⋯ ⋯ P z.1 z.2
+                        T ∂ν.prod (Research.QuantumRawMeasure.rawScheduleLaw μ p) ≤
+                    √↑d *
+                      (Real.exp (Research.Constants.K (↑q) p * (↑T + 1) * Research.Constants.theta (↑q) p ^ (2 * n)) -
+                        1)
+@Research.QuantumRawMixedState.rawMixedDensity_eq_physicalMarginal : ∀ {n T q : ℕ} (hn : 0 < n) (hT : 0 < T)
+  (x : Research.QuantumEncoderSelection.RawSchedule n T q) (t : ℕ)
+  (h : Research.InstrumentTree.History (Research.QuantumRawInstrument.RawLayerLabel q x.1) t),
+  Research.QuantumRawMixedState.rawMixedDensity hn hT x t h =
+    Research.QuantumInstrumentTransfer.physicalMarginal
+      (Research.InstrumentTree.amplitude Research.QuantumEncoderLaw.bellOn
+        (Research.QuantumRawInstrument.rawLayerInstrument hn hT x.1 x.2) t h)
+@Research.QuantumEntropyHit.entropyHitProbability_le_referenceHitProbability : ∀ {A : ℕ → Type u_1}
+  [inst : (t : ℕ) → Fintype (A t)] {R : Type u_2} [inst_1 : Fintype R] [inst_2 : DecidableEq R] {S : ℕ → Type u_3}
+  [inst_3 : (t : ℕ) → Fintype (S t)] [inst_4 : (t : ℕ) → DecidableEq (S t)],
+  0 < Fintype.card R →
+    ∀ (C : Matrix R (S 0) ℂ) (K : Research.InstrumentTree.Instrument A S) (c : ℝ) (N : ℕ),
+      (∀ t < N, Research.InstrumentTree.CompleteAt K t) →
+        Research.QuantumEntropyHit.entropyHitProbability C K c N ≤
+          Research.QuantumReferencePurification.referenceHitProbability C K (Real.exp (-c)) N
+
+EXIT_CODE=0

@@ -1,0 +1,52 @@
+{
+  "files": [
+    {
+      "path": "verification/sources/monitored_graph_checks.py",
+      "sha256": "7914a48c28264f51a39ded90823cf2c0702b7099033cb6ca60f6f342209a0ee1"
+    },
+    {
+      "path": "verification/sources/monitored_born_entropy_checks.py",
+      "sha256": "6369e0a27db69baeb040a894293971de5037b708bc0ff92b4628d394f6a7063a"
+    },
+    {
+      "path": "verification/sources/independent_exact_checks.py",
+      "sha256": "2223c66d58f115ca414ddb25c1eb8523d6bee55c8a96f2899bf41113cab0c58b"
+    },
+    {
+      "path": "verification/sources/independent_geometry_checks.py",
+      "sha256": "a38567a0eb02599695cf2be3a076a4ea5e38c449eabf509311d0d33d4116156a"
+    },
+    {
+      "path": "verification/temporal/temporal_geometry_check.py",
+      "sha256": "2b6d5f373eb8c4859936c4e19a525abde48e0d0c40c19579a6afc748402851df"
+    },
+    {
+      "path": "verification/temporal/baseline_face_walker.py",
+      "sha256": "a38567a0eb02599695cf2be3a076a4ea5e38c449eabf509311d0d33d4116156a"
+    },
+    {
+      "path": "figures/make_figures.py",
+      "sha256": "1c4685247240048dbc0b146c35efffc07877ad4f71b7630d5a9ee0374b06c0e6"
+    },
+    {
+      "path": "figures/finite_graph_and_interface.pdf",
+      "sha256": "4aed8e102bacb0bc956e7c5f643706c3b475172d1d9940b05760594280f841b8"
+    },
+    {
+      "path": "figures/finite_graph_and_interface.svg",
+      "sha256": "b7c98eec94b5e13d0503e4c6db1ebe4fcd968c40d87fbc5adf9a1f7574e5fe71"
+    },
+    {
+      "path": "figures/finite_graph_and_interface.png",
+      "sha256": "debffe2882a2ac67570aaca0435cd7631b45de6e885f84531ddb8b4c9af4bec1"
+    },
+    {
+      "path": "figures/figure_geometry.json",
+      "sha256": "08394660a85671993ba9b4e5e2103bdf590a5373bdbf920c41b04e2fc777e9db"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "77c0b755777216fe810c95401db5ac4d39e2a0653f5b30b3847866282b6fcade"
+    }
+  ]
+}

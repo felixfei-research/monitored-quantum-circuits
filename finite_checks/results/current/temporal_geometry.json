@@ -1,0 +1,320 @@
+{
+  "status": "All exact finite temporal-geometry diagnostics passed.",
+  "limits": "Finite diagnostics do not prove the all-size assertions.",
+  "geometry_and_maxflow_cases": 133,
+  "tested_lengths": [
+    4,
+    40
+  ],
+  "face_size_histogram": {
+    "3": 5016,
+    "4": 25859,
+    "5": 2584
+  },
+  "cases": [
+    {
+      "L": 4,
+      "T": 2,
+      "gates": 3,
+      "spin_assignments": 8,
+      "positive_lr_cylinders": 8,
+      "real_crossing_histogram": {
+        "4": 5,
+        "6": 2,
+        "8": 1
+      },
+      "positive_components_per_assignment": {
+        "1": 8
+      },
+      "signed_component_excess": {
+        "1": 8
+      },
+      "compatible_pairs": 0,
+      "compatible_pairs_sharing_same_sign_vertices": 0,
+      "compatible_nonempty_families": 8,
+      "maximum_compatible_family_size": 1,
+      "exact_cylinder_masses": true,
+      "exact_pair_intersection_masses": true,
+      "exact_all_family_intersection_masses": true,
+      "compatible_components_have_disjoint_crossed_edges_and_triangles": true,
+      "inclusion_exclusion_coefficient_one": true
+    },
+    {
+      "L": 4,
+      "T": 3,
+      "gates": 5,
+      "spin_assignments": 32,
+      "positive_lr_cylinders": 18,
+      "real_crossing_histogram": {
+        "4": 8,
+        "6": 8,
+        "8": 2
+      },
+      "positive_components_per_assignment": {
+        "1": 32
+      },
+      "signed_component_excess": {
+        "1": 32
+      },
+      "compatible_pairs": 0,
+      "compatible_pairs_sharing_same_sign_vertices": 0,
+      "compatible_nonempty_families": 18,
+      "maximum_compatible_family_size": 1,
+      "exact_cylinder_masses": true,
+      "exact_pair_intersection_masses": true,
+      "exact_all_family_intersection_masses": true,
+      "compatible_components_have_disjoint_crossed_edges_and_triangles": true,
+      "inclusion_exclusion_coefficient_one": true
+    },
+    {
+      "L": 4,
+      "T": 4,
+      "gates": 6,
+      "spin_assignments": 64,
+      "positive_lr_cylinders": 31,
+      "real_crossing_histogram": {
+        "4": 9,
+        "6": 10,
+        "8": 9,
+        "10": 2,
+        "12": 1
+      },
+      "positive_components_per_assignment": {
+        "1": 63,
+        "2": 1
+      },
+      "signed_component_excess": {
+        "1": 64
+      },
+      "compatible_pairs": 1,
+      "compatible_pairs_sharing_same_sign_vertices": 0,
+      "compatible_nonempty_families": 32,
+      "maximum_compatible_family_size": 2,
+      "exact_cylinder_masses": true,
+      "exact_pair_intersection_masses": true,
+      "exact_all_family_intersection_masses": true,
+      "compatible_components_have_disjoint_crossed_edges_and_triangles": true,
+      "inclusion_exclusion_coefficient_one": true
+    },
+    {
+      "L": 4,
+      "T": 5,
+      "gates": 8,
+      "spin_assignments": 256,
+      "positive_lr_cylinders": 56,
+      "real_crossing_histogram": {
+        "4": 12,
+        "6": 16,
+        "8": 22,
+        "10": 4,
+        "12": 2
+      },
+      "positive_components_per_assignment": {
+        "1": 240,
+        "2": 16
+      },
+      "signed_component_excess": {
+        "1": 256
+      },
+      "compatible_pairs": 9,
+      "compatible_pairs_sharing_same_sign_vertices": 0,
+      "compatible_nonempty_families": 65,
+      "maximum_compatible_family_size": 2,
+      "exact_cylinder_masses": true,
+      "exact_pair_intersection_masses": true,
+      "exact_all_family_intersection_masses": true,
+      "compatible_components_have_disjoint_crossed_edges_and_triangles": true,
+      "inclusion_exclusion_coefficient_one": true
+    },
+    {
+      "L": 4,
+      "T": 6,
+      "gates": 9,
+      "spin_assignments": 512,
+      "positive_lr_cylinders": 92,
+      "real_crossing_histogram": {
+        "4": 13,
+        "6": 18,
+        "8": 29,
+        "10": 18,
+        "12": 11,
+        "14": 2,
+        "16": 1
+      },
+      "positive_components_per_assignment": {
+        "1": 467,
+        "2": 45
+      },
+      "signed_component_excess": {
+        "1": 512
+      },
+      "compatible_pairs": 22,
+      "compatible_pairs_sharing_same_sign_vertices": 0,
+      "compatible_nonempty_families": 114,
+      "maximum_compatible_family_size": 2,
+      "exact_cylinder_masses": true,
+      "exact_pair_intersection_masses": true,
+      "exact_all_family_intersection_masses": true,
+      "compatible_components_have_disjoint_crossed_edges_and_triangles": true,
+      "inclusion_exclusion_coefficient_one": true
+    },
+    {
+      "L": 4,
+      "T": 8,
+      "gates": 12,
+      "spin_assignments": 4096,
+      "positive_lr_cylinders": 237,
+      "real_crossing_histogram": {
+        "4": 17,
+        "6": 26,
+        "8": 49,
+        "10": 58,
+        "12": 49,
+        "14": 22,
+        "16": 13,
+        "18": 2,
+        "20": 1
+      },
+      "positive_components_per_assignment": {
+        "1": 3312,
+        "2": 783,
+        "3": 1
+      },
+      "signed_component_excess": {
+        "1": 4096
+      },
+      "compatible_pairs": 168,
+      "compatible_pairs_sharing_same_sign_vertices": 0,
+      "compatible_nonempty_families": 406,
+      "maximum_compatible_family_size": 3,
+      "exact_cylinder_masses": true,
+      "exact_pair_intersection_masses": true,
+      "exact_all_family_intersection_masses": true,
+      "compatible_components_have_disjoint_crossed_edges_and_triangles": true,
+      "inclusion_exclusion_coefficient_one": true
+    },
+    {
+      "L": 6,
+      "T": 2,
+      "gates": 5,
+      "spin_assignments": 32,
+      "positive_lr_cylinders": 32,
+      "real_crossing_histogram": {
+        "6": 13,
+        "8": 10,
+        "10": 6,
+        "12": 2,
+        "14": 1
+      },
+      "positive_components_per_assignment": {
+        "1": 32
+      },
+      "signed_component_excess": {
+        "1": 32
+      },
+      "compatible_pairs": 0,
+      "compatible_pairs_sharing_same_sign_vertices": 0,
+      "compatible_nonempty_families": 32,
+      "maximum_compatible_family_size": 1,
+      "exact_cylinder_masses": true,
+      "exact_pair_intersection_masses": true,
+      "exact_all_family_intersection_masses": true,
+      "compatible_components_have_disjoint_crossed_edges_and_triangles": true,
+      "inclusion_exclusion_coefficient_one": true
+    },
+    {
+      "L": 6,
+      "T": 3,
+      "gates": 8,
+      "spin_assignments": 256,
+      "positive_lr_cylinders": 126,
+      "real_crossing_histogram": {
+        "6": 24,
+        "8": 40,
+        "10": 38,
+        "12": 20,
+        "14": 4
+      },
+      "positive_components_per_assignment": {
+        "1": 256
+      },
+      "signed_component_excess": {
+        "1": 256
+      },
+      "compatible_pairs": 0,
+      "compatible_pairs_sharing_same_sign_vertices": 0,
+      "compatible_nonempty_families": 126,
+      "maximum_compatible_family_size": 1,
+      "exact_cylinder_masses": true,
+      "exact_pair_intersection_masses": true,
+      "exact_all_family_intersection_masses": true,
+      "compatible_components_have_disjoint_crossed_edges_and_triangles": true,
+      "inclusion_exclusion_coefficient_one": true
+    },
+    {
+      "L": 6,
+      "T": 4,
+      "gates": 10,
+      "spin_assignments": 1024,
+      "positive_lr_cylinders": 391,
+      "real_crossing_histogram": {
+        "6": 29,
+        "8": 60,
+        "10": 98,
+        "12": 104,
+        "14": 67,
+        "16": 22,
+        "18": 8,
+        "20": 2,
+        "22": 1
+      },
+      "positive_components_per_assignment": {
+        "1": 1023,
+        "2": 1
+      },
+      "signed_component_excess": {
+        "1": 1024
+      },
+      "compatible_pairs": 1,
+      "compatible_pairs_sharing_same_sign_vertices": 0,
+      "compatible_nonempty_families": 392,
+      "maximum_compatible_family_size": 2,
+      "exact_cylinder_masses": true,
+      "exact_pair_intersection_masses": true,
+      "exact_all_family_intersection_masses": true,
+      "compatible_components_have_disjoint_crossed_edges_and_triangles": true,
+      "inclusion_exclusion_coefficient_one": true
+    },
+    {
+      "L": 8,
+      "T": 3,
+      "gates": 11,
+      "spin_assignments": 2048,
+      "positive_lr_cylinders": 882,
+      "real_crossing_histogram": {
+        "8": 72,
+        "10": 168,
+        "12": 242,
+        "14": 216,
+        "16": 128,
+        "18": 48,
+        "20": 8
+      },
+      "positive_components_per_assignment": {
+        "1": 2048
+      },
+      "signed_component_excess": {
+        "1": 2048
+      },
+      "compatible_pairs": 0,
+      "compatible_pairs_sharing_same_sign_vertices": 0,
+      "compatible_nonempty_families": 882,
+      "maximum_compatible_family_size": 1,
+      "exact_cylinder_masses": true,
+      "exact_pair_intersection_masses": true,
+      "exact_all_family_intersection_masses": true,
+      "compatible_components_have_disjoint_crossed_edges_and_triangles": true,
+      "inclusion_exclusion_coefficient_one": true
+    }
+  ]
+}

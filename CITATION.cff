@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Please cite the preprint when using these materials."
+type: software
+title: "Spectral Volume Laws and Exponentially Long Quantum Memory in Monitored Random Circuits"
+version: "1.0.0"
+repository-code: "https://github.com/ff-fdt/monitored-quantum-circuits"
+authors:
+  - family-names: "Fei"
+    given-names: "Felix Dongting"
+    orcid: "https://orcid.org/0009-0000-8891-7101"
+preferred-citation:
+  type: unpublished
+  title: "Spectral Volume Laws and Exponentially Long Quantum Memory in Monitored Random Circuits"
+  year: 2026
+  authors:
+    - family-names: "Fei"
+      given-names: "Felix Dongting"
+      orcid: "https://orcid.org/0009-0000-8891-7101"

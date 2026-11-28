@@ -1,0 +1,1386 @@
+{
+  "status": "All exact finite temporal-geometry diagnostics passed.",
+  "limits": "Finite diagnostics do not prove the all-size assertions.",
+  "geometry_and_maxflow_cases": 133,
+  "tested_lengths": [
+    4,
+    40
+  ],
+  "face_size_histogram": {
+    "3": 5016,
+    "4": 25859,
+    "5": 2584
+  },
+  "cases": [
+    {
+      "L": 4,
+      "T": 2,
+      "gates": 3,
+      "spin_assignments": 8,
+      "positive_lr_cylinders": 8,
+      "real_crossing_histogram": {
+        "4": 5,
+        "6": 2,
+        "8": 1
+      },
+      "positive_components_per_assignment": {
+        "1": 8
+      },
+      "signed_component_excess": {
+        "1": 8
+      },
+      "compatible_pairs": 0,
+      "compatible_pairs_sharing_same_sign_vertices": 0,
+      "compatible_nonempty_families": 8,
+      "maximum_compatible_family_size": 1,
+      "exact_cylinder_masses": true,
+      "exact_pair_intersection_masses": true,
+      "exact_all_family_intersection_masses": true,
+      "compatible_components_have_disjoint_crossed_edges_and_triangles": true,
+      "inclusion_exclusion_coefficient_one": true
+    },
+    {
+      "L": 4,
+      "T": 3,
+      "gates": 5,
+      "spin_assignments": 32,
+      "positive_lr_cylinders": 18,
+      "real_crossing_histogram": {
+        "4": 8,
+        "6": 8,
+        "8": 2
+      },
+      "positive_components_per_assignment": {
+        "1": 32
+      },
+      "signed_component_excess": {
+        "1": 32
+      },
+      "compatible_pairs": 0,
+      "compatible_pairs_sharing_same_sign_vertices": 0,
+      "compatible_nonempty_families": 18,
+      "maximum_compatible_family_size": 1,
+      "exact_cylinder_masses": true,
+      "exact_pair_intersection_masses": true,
+      "exact_all_family_intersection_masses": true,
+      "compatible_components_have_disjoint_crossed_edges_and_triangles": true,
+      "inclusion_exclusion_coefficient_one": true
+    },
+    {
+      "L": 4,
+      "T": 4,
+      "gates": 6,
+      "spin_assignments": 64,
+      "positive_lr_cylinders": 31,
+      "real_crossing_histogram": {
+        "4": 9,
+        "6": 10,
+        "8": 9,
+        "10": 2,
+        "12": 1
+      },
+      "positive_components_per_assignment": {
+        "1": 63,
+        "2": 1
+      },
+      "signed_component_excess": {
+        "1": 64
+      },
+      "compatible_pairs": 1,
+      "compatible_pairs_sharing_same_sign_vertices": 0,
+      "compatible_nonempty_families": 32,
+      "maximum_compatible_family_size": 2,
+      "exact_cylinder_masses": true,
+      "exact_pair_intersection_masses": true,
+      "exact_all_family_intersection_masses": true,
+      "compatible_components_have_disjoint_crossed_edges_and_triangles": true,
+      "inclusion_exclusion_coefficient_one": true
+    },
+    {
+      "L": 4,
+      "T": 5,
+      "gates": 8,
+      "spin_assignments": 256,
+      "positive_lr_cylinders": 56,
+      "real_crossing_histogram": {
+        "4": 12,
+        "6": 16,
+        "8": 22,
+        "10": 4,
+        "12": 2
+      },
+      "positive_components_per_assignment": {
+        "1": 240,
+        "2": 16
+      },
+      "signed_component_excess": {
+        "1": 256
+      },
+      "compatible_pairs": 9,
+      "compatible_pairs_sharing_same_sign_vertices": 0,
+      "compatible_nonempty_families": 65,
+      "maximum_compatible_family_size": 2,
+      "exact_cylinder_masses": true,
+      "exact_pair_intersection_masses": true,
+      "exact_all_family_intersection_masses": true,
+      "compatible_components_have_disjoint_crossed_edges_and_triangles": true,
+      "inclusion_exclusion_coefficient_one": true
+    },
+    {
+      "L": 4,
+      "T": 6,
+      "gates": 9,
+      "spin_assignments": 512,
+      "positive_lr_cylinders": 92,
+      "real_crossing_histogram": {
+        "4": 13,
+        "6": 18,
+        "8": 29,
+        "10": 18,
+        "12": 11,
+        "14": 2,
+        "16": 1
+      },
+      "positive_components_per_assignment": {
+        "1": 467,
+        "2": 45
+      },
+      "signed_component_excess": {
+        "1": 512
+      },
+      "compatible_pairs": 22,
+      "compatible_pairs_sharing_same_sign_vertices": 0,
+      "compatible_nonempty_families": 114,
+      "maximum_compatible_family_size": 2,
+      "exact_cylinder_masses": true,
+      "exact_pair_intersection_masses": true,
+      "exact_all_family_intersection_masses": true,
+      "compatible_components_have_disjoint_crossed_edges_and_triangles": true,
+      "inclusion_exclusion_coefficient_one": true
+    },
+    {
+      "L": 4,
+      "T": 8,
+      "gates": 12,
+      "spin_assignments": 4096,
+      "positive_lr_cylinders": 237,
+      "real_crossing_histogram": {
+        "4": 17,
+        "6": 26,
+        "8": 49,
+        "10": 58,
+        "12": 49,
+        "14": 22,
+        "16": 13,
+        "18": 2,
+        "20": 1
+      },
+      "positive_components_per_assignment": {
+        "1": 3312,
+        "2": 783,
+        "3": 1
+      },
+      "signed_component_excess": {
+        "1": 4096
+      },
+      "compatible_pairs": 168,
+      "compatible_pairs_sharing_same_sign_vertices": 0,
+      "compatible_nonempty_families": 406,
+      "maximum_compatible_family_size": 3,
+      "exact_cylinder_masses": true,
+      "exact_pair_intersection_masses": true,
+      "exact_all_family_intersection_masses": true,
+      "compatible_components_have_disjoint_crossed_edges_and_triangles": true,
+      "inclusion_exclusion_coefficient_one": true
+    },
+    {
+      "L": 6,
+      "T": 2,
+      "gates": 5,
+      "spin_assignments": 32,
+      "positive_lr_cylinders": 32,
+      "real_crossing_histogram": {
+        "6": 13,
+        "8": 10,
+        "10": 6,
+        "12": 2,
+        "14": 1
+      },
+      "positive_components_per_assignment": {
+        "1": 32
+      },
+      "signed_component_excess": {
+        "1": 32
+      },
+      "compatible_pairs": 0,
+      "compatible_pairs_sharing_same_sign_vertices": 0,
+      "compatible_nonempty_families": 32,
+      "maximum_compatible_family_size": 1,
+      "exact_cylinder_masses": true,
+      "exact_pair_intersection_masses": true,
+      "exact_all_family_intersection_masses": true,
+      "compatible_components_have_disjoint_crossed_edges_and_triangles": true,
+      "inclusion_exclusion_coefficient_one": true
+    },
+    {
+      "L": 6,
+      "T": 3,
+      "gates": 8,
+      "spin_assignments": 256,
+      "positive_lr_cylinders": 126,
+      "real_crossing_histogram": {
+        "6": 24,
+        "8": 40,
+        "10": 38,
+        "12": 20,
+        "14": 4
+      },
+      "positive_components_per_assignment": {
+        "1": 256
+      },
+      "signed_component_excess": {
+        "1": 256
+      },
+      "compatible_pairs": 0,
+      "compatible_pairs_sharing_same_sign_vertices": 0,
+      "compatible_nonempty_families": 126,
+      "maximum_compatible_family_size": 1,
+      "exact_cylinder_masses": true,
+      "exact_pair_intersection_masses": true,
+      "exact_all_family_intersection_masses": true,
+      "compatible_components_have_disjoint_crossed_edges_and_triangles": true,
+      "inclusion_exclusion_coefficient_one": true
+    },
+    {
+      "L": 6,
+      "T": 4,
+      "gates": 10,
+      "spin_assignments": 1024,
+      "positive_lr_cylinders": 391,
+      "real_crossing_histogram": {
+        "6": 29,
+        "8": 60,
+        "10": 98,
+        "12": 104,
+        "14": 67,
+        "16": 22,
+        "18": 8,
+        "20": 2,
+        "22": 1
+      },
+      "positive_components_per_assignment": {
+        "1": 1023,
+        "2": 1
+      },
+      "signed_component_excess": {
+        "1": 1024
+      },
+      "compatible_pairs": 1,
+      "compatible_pairs_sharing_same_sign_vertices": 0,
+      "compatible_nonempty_families": 392,
+      "maximum_compatible_family_size": 2,
+      "exact_cylinder_masses": true,
+      "exact_pair_intersection_masses": true,
+      "exact_all_family_intersection_masses": true,
+      "compatible_components_have_disjoint_crossed_edges_and_triangles": true,
+      "inclusion_exclusion_coefficient_one": true
+    },
+    {
+      "L": 8,
+      "T": 3,
+      "gates": 11,
+      "spin_assignments": 2048,
+      "positive_lr_cylinders": 882,
+      "real_crossing_histogram": {
+        "8": 72,
+        "10": 168,
+        "12": 242,
+        "14": 216,
+        "16": 128,
+        "18": 48,
+        "20": 8
+      },
+      "positive_components_per_assignment": {
+        "1": 2048
+      },
+      "signed_component_excess": {
+        "1": 2048
+      },
+      "compatible_pairs": 0,
+      "compatible_pairs_sharing_same_sign_vertices": 0,
+      "compatible_nonempty_families": 882,
+      "maximum_compatible_family_size": 1,
+      "exact_cylinder_masses": true,
+      "exact_pair_intersection_masses": true,
+      "exact_all_family_intersection_masses": true,
+      "compatible_components_have_disjoint_crossed_edges_and_triangles": true,
+      "inclusion_exclusion_coefficient_one": true
+    }
+  ],
+  "geometry_cases": [
+    {
+      "L": 4,
+      "T": 2,
+      "faces": 6,
+      "max_face_size": 5,
+      "left_ports": 2,
+      "mincut": 4
+    },
+    {
+      "L": 4,
+      "T": 3,
+      "faces": 8,
+      "max_face_size": 5,
+      "left_ports": 3,
+      "mincut": 4
+    },
+    {
+      "L": 4,
+      "T": 4,
+      "faces": 9,
+      "max_face_size": 5,
+      "left_ports": 3,
+      "mincut": 4
+    },
+    {
+      "L": 4,
+      "T": 5,
+      "faces": 11,
+      "max_face_size": 5,
+      "left_ports": 4,
+      "mincut": 4
+    },
+    {
+      "L": 4,
+      "T": 4,
+      "faces": 9,
+      "max_face_size": 5,
+      "left_ports": 3,
+      "mincut": 4
+    },
+    {
+      "L": 4,
+      "T": 5,
+      "faces": 11,
+      "max_face_size": 5,
+      "left_ports": 4,
+      "mincut": 4
+    },
+    {
+      "L": 4,
+      "T": 12,
+      "faces": 21,
+      "max_face_size": 5,
+      "left_ports": 7,
+      "mincut": 4
+    },
+    {
+      "L": 6,
+      "T": 2,
+      "faces": 10,
+      "max_face_size": 5,
+      "left_ports": 2,
+      "mincut": 6
+    },
+    {
+      "L": 6,
+      "T": 3,
+      "faces": 13,
+      "max_face_size": 5,
+      "left_ports": 3,
+      "mincut": 6
+    },
+    {
+      "L": 6,
+      "T": 4,
+      "faces": 15,
+      "max_face_size": 5,
+      "left_ports": 3,
+      "mincut": 6
+    },
+    {
+      "L": 6,
+      "T": 5,
+      "faces": 18,
+      "max_face_size": 5,
+      "left_ports": 4,
+      "mincut": 6
+    },
+    {
+      "L": 6,
+      "T": 6,
+      "faces": 20,
+      "max_face_size": 5,
+      "left_ports": 4,
+      "mincut": 6
+    },
+    {
+      "L": 6,
+      "T": 7,
+      "faces": 23,
+      "max_face_size": 5,
+      "left_ports": 5,
+      "mincut": 6
+    },
+    {
+      "L": 6,
+      "T": 18,
+      "faces": 50,
+      "max_face_size": 5,
+      "left_ports": 10,
+      "mincut": 6
+    },
+    {
+      "L": 8,
+      "T": 2,
+      "faces": 14,
+      "max_face_size": 5,
+      "left_ports": 2,
+      "mincut": 8
+    },
+    {
+      "L": 8,
+      "T": 3,
+      "faces": 18,
+      "max_face_size": 5,
+      "left_ports": 3,
+      "mincut": 8
+    },
+    {
+      "L": 8,
+      "T": 4,
+      "faces": 21,
+      "max_face_size": 5,
+      "left_ports": 3,
+      "mincut": 8
+    },
+    {
+      "L": 8,
+      "T": 5,
+      "faces": 25,
+      "max_face_size": 5,
+      "left_ports": 4,
+      "mincut": 8
+    },
+    {
+      "L": 8,
+      "T": 8,
+      "faces": 35,
+      "max_face_size": 5,
+      "left_ports": 5,
+      "mincut": 8
+    },
+    {
+      "L": 8,
+      "T": 9,
+      "faces": 39,
+      "max_face_size": 5,
+      "left_ports": 6,
+      "mincut": 8
+    },
+    {
+      "L": 8,
+      "T": 24,
+      "faces": 91,
+      "max_face_size": 5,
+      "left_ports": 13,
+      "mincut": 8
+    },
+    {
+      "L": 10,
+      "T": 2,
+      "faces": 18,
+      "max_face_size": 5,
+      "left_ports": 2,
+      "mincut": 10
+    },
+    {
+      "L": 10,
+      "T": 3,
+      "faces": 23,
+      "max_face_size": 5,
+      "left_ports": 3,
+      "mincut": 10
+    },
+    {
+      "L": 10,
+      "T": 4,
+      "faces": 27,
+      "max_face_size": 5,
+      "left_ports": 3,
+      "mincut": 10
+    },
+    {
+      "L": 10,
+      "T": 5,
+      "faces": 32,
+      "max_face_size": 5,
+      "left_ports": 4,
+      "mincut": 10
+    },
+    {
+      "L": 10,
+      "T": 10,
+      "faces": 54,
+      "max_face_size": 5,
+      "left_ports": 6,
+      "mincut": 10
+    },
+    {
+      "L": 10,
+      "T": 11,
+      "faces": 59,
+      "max_face_size": 5,
+      "left_ports": 7,
+      "mincut": 10
+    },
+    {
+      "L": 10,
+      "T": 30,
+      "faces": 144,
+      "max_face_size": 5,
+      "left_ports": 16,
+      "mincut": 10
+    },
+    {
+      "L": 12,
+      "T": 2,
+      "faces": 22,
+      "max_face_size": 5,
+      "left_ports": 2,
+      "mincut": 12
+    },
+    {
+      "L": 12,
+      "T": 3,
+      "faces": 28,
+      "max_face_size": 5,
+      "left_ports": 3,
+      "mincut": 12
+    },
+    {
+      "L": 12,
+      "T": 4,
+      "faces": 33,
+      "max_face_size": 5,
+      "left_ports": 3,
+      "mincut": 12
+    },
+    {
+      "L": 12,
+      "T": 5,
+      "faces": 39,
+      "max_face_size": 5,
+      "left_ports": 4,
+      "mincut": 12
+    },
+    {
+      "L": 12,
+      "T": 12,
+      "faces": 77,
+      "max_face_size": 5,
+      "left_ports": 7,
+      "mincut": 12
+    },
+    {
+      "L": 12,
+      "T": 13,
+      "faces": 83,
+      "max_face_size": 5,
+      "left_ports": 8,
+      "mincut": 12
+    },
+    {
+      "L": 12,
+      "T": 36,
+      "faces": 209,
+      "max_face_size": 5,
+      "left_ports": 19,
+      "mincut": 12
+    },
+    {
+      "L": 14,
+      "T": 2,
+      "faces": 26,
+      "max_face_size": 5,
+      "left_ports": 2,
+      "mincut": 14
+    },
+    {
+      "L": 14,
+      "T": 3,
+      "faces": 33,
+      "max_face_size": 5,
+      "left_ports": 3,
+      "mincut": 14
+    },
+    {
+      "L": 14,
+      "T": 4,
+      "faces": 39,
+      "max_face_size": 5,
+      "left_ports": 3,
+      "mincut": 14
+    },
+    {
+      "L": 14,
+      "T": 5,
+      "faces": 46,
+      "max_face_size": 5,
+      "left_ports": 4,
+      "mincut": 14
+    },
+    {
+      "L": 14,
+      "T": 14,
+      "faces": 104,
+      "max_face_size": 5,
+      "left_ports": 8,
+      "mincut": 14
+    },
+    {
+      "L": 14,
+      "T": 15,
+      "faces": 111,
+      "max_face_size": 5,
+      "left_ports": 9,
+      "mincut": 14
+    },
+    {
+      "L": 14,
+      "T": 42,
+      "faces": 286,
+      "max_face_size": 5,
+      "left_ports": 22,
+      "mincut": 14
+    },
+    {
+      "L": 16,
+      "T": 2,
+      "faces": 30,
+      "max_face_size": 5,
+      "left_ports": 2,
+      "mincut": 16
+    },
+    {
+      "L": 16,
+      "T": 3,
+      "faces": 38,
+      "max_face_size": 5,
+      "left_ports": 3,
+      "mincut": 16
+    },
+    {
+      "L": 16,
+      "T": 4,
+      "faces": 45,
+      "max_face_size": 5,
+      "left_ports": 3,
+      "mincut": 16
+    },
+    {
+      "L": 16,
+      "T": 5,
+      "faces": 53,
+      "max_face_size": 5,
+      "left_ports": 4,
+      "mincut": 16
+    },
+    {
+      "L": 16,
+      "T": 16,
+      "faces": 135,
+      "max_face_size": 5,
+      "left_ports": 9,
+      "mincut": 16
+    },
+    {
+      "L": 16,
+      "T": 17,
+      "faces": 143,
+      "max_face_size": 5,
+      "left_ports": 10,
+      "mincut": 16
+    },
+    {
+      "L": 16,
+      "T": 48,
+      "faces": 375,
+      "max_face_size": 5,
+      "left_ports": 25,
+      "mincut": 16
+    },
+    {
+      "L": 18,
+      "T": 2,
+      "faces": 34,
+      "max_face_size": 5,
+      "left_ports": 2,
+      "mincut": 18
+    },
+    {
+      "L": 18,
+      "T": 3,
+      "faces": 43,
+      "max_face_size": 5,
+      "left_ports": 3,
+      "mincut": 18
+    },
+    {
+      "L": 18,
+      "T": 4,
+      "faces": 51,
+      "max_face_size": 5,
+      "left_ports": 3,
+      "mincut": 18
+    },
+    {
+      "L": 18,
+      "T": 5,
+      "faces": 60,
+      "max_face_size": 5,
+      "left_ports": 4,
+      "mincut": 18
+    },
+    {
+      "L": 18,
+      "T": 18,
+      "faces": 170,
+      "max_face_size": 5,
+      "left_ports": 10,
+      "mincut": 18
+    },
+    {
+      "L": 18,
+      "T": 19,
+      "faces": 179,
+      "max_face_size": 5,
+      "left_ports": 11,
+      "mincut": 18
+    },
+    {
+      "L": 18,
+      "T": 54,
+      "faces": 476,
+      "max_face_size": 5,
+      "left_ports": 28,
+      "mincut": 18
+    },
+    {
+      "L": 20,
+      "T": 2,
+      "faces": 38,
+      "max_face_size": 5,
+      "left_ports": 2,
+      "mincut": 20
+    },
+    {
+      "L": 20,
+      "T": 3,
+      "faces": 48,
+      "max_face_size": 5,
+      "left_ports": 3,
+      "mincut": 20
+    },
+    {
+      "L": 20,
+      "T": 4,
+      "faces": 57,
+      "max_face_size": 5,
+      "left_ports": 3,
+      "mincut": 20
+    },
+    {
+      "L": 20,
+      "T": 5,
+      "faces": 67,
+      "max_face_size": 5,
+      "left_ports": 4,
+      "mincut": 20
+    },
+    {
+      "L": 20,
+      "T": 20,
+      "faces": 209,
+      "max_face_size": 5,
+      "left_ports": 11,
+      "mincut": 20
+    },
+    {
+      "L": 20,
+      "T": 21,
+      "faces": 219,
+      "max_face_size": 5,
+      "left_ports": 12,
+      "mincut": 20
+    },
+    {
+      "L": 20,
+      "T": 60,
+      "faces": 589,
+      "max_face_size": 5,
+      "left_ports": 31,
+      "mincut": 20
+    },
+    {
+      "L": 22,
+      "T": 2,
+      "faces": 42,
+      "max_face_size": 5,
+      "left_ports": 2,
+      "mincut": 22
+    },
+    {
+      "L": 22,
+      "T": 3,
+      "faces": 53,
+      "max_face_size": 5,
+      "left_ports": 3,
+      "mincut": 22
+    },
+    {
+      "L": 22,
+      "T": 4,
+      "faces": 63,
+      "max_face_size": 5,
+      "left_ports": 3,
+      "mincut": 22
+    },
+    {
+      "L": 22,
+      "T": 5,
+      "faces": 74,
+      "max_face_size": 5,
+      "left_ports": 4,
+      "mincut": 22
+    },
+    {
+      "L": 22,
+      "T": 22,
+      "faces": 252,
+      "max_face_size": 5,
+      "left_ports": 12,
+      "mincut": 22
+    },
+    {
+      "L": 22,
+      "T": 23,
+      "faces": 263,
+      "max_face_size": 5,
+      "left_ports": 13,
+      "mincut": 22
+    },
+    {
+      "L": 22,
+      "T": 66,
+      "faces": 714,
+      "max_face_size": 5,
+      "left_ports": 34,
+      "mincut": 22
+    },
+    {
+      "L": 24,
+      "T": 2,
+      "faces": 46,
+      "max_face_size": 5,
+      "left_ports": 2,
+      "mincut": 24
+    },
+    {
+      "L": 24,
+      "T": 3,
+      "faces": 58,
+      "max_face_size": 5,
+      "left_ports": 3,
+      "mincut": 24
+    },
+    {
+      "L": 24,
+      "T": 4,
+      "faces": 69,
+      "max_face_size": 5,
+      "left_ports": 3,
+      "mincut": 24
+    },
+    {
+      "L": 24,
+      "T": 5,
+      "faces": 81,
+      "max_face_size": 5,
+      "left_ports": 4,
+      "mincut": 24
+    },
+    {
+      "L": 24,
+      "T": 24,
+      "faces": 299,
+      "max_face_size": 5,
+      "left_ports": 13,
+      "mincut": 24
+    },
+    {
+      "L": 24,
+      "T": 25,
+      "faces": 311,
+      "max_face_size": 5,
+      "left_ports": 14,
+      "mincut": 24
+    },
+    {
+      "L": 24,
+      "T": 72,
+      "faces": 851,
+      "max_face_size": 5,
+      "left_ports": 37,
+      "mincut": 24
+    },
+    {
+      "L": 26,
+      "T": 2,
+      "faces": 50,
+      "max_face_size": 5,
+      "left_ports": 2,
+      "mincut": 26
+    },
+    {
+      "L": 26,
+      "T": 3,
+      "faces": 63,
+      "max_face_size": 5,
+      "left_ports": 3,
+      "mincut": 26
+    },
+    {
+      "L": 26,
+      "T": 4,
+      "faces": 75,
+      "max_face_size": 5,
+      "left_ports": 3,
+      "mincut": 26
+    },
+    {
+      "L": 26,
+      "T": 5,
+      "faces": 88,
+      "max_face_size": 5,
+      "left_ports": 4,
+      "mincut": 26
+    },
+    {
+      "L": 26,
+      "T": 26,
+      "faces": 350,
+      "max_face_size": 5,
+      "left_ports": 14,
+      "mincut": 26
+    },
+    {
+      "L": 26,
+      "T": 27,
+      "faces": 363,
+      "max_face_size": 5,
+      "left_ports": 15,
+      "mincut": 26
+    },
+    {
+      "L": 26,
+      "T": 78,
+      "faces": 1000,
+      "max_face_size": 5,
+      "left_ports": 40,
+      "mincut": 26
+    },
+    {
+      "L": 28,
+      "T": 2,
+      "faces": 54,
+      "max_face_size": 5,
+      "left_ports": 2,
+      "mincut": 28
+    },
+    {
+      "L": 28,
+      "T": 3,
+      "faces": 68,
+      "max_face_size": 5,
+      "left_ports": 3,
+      "mincut": 28
+    },
+    {
+      "L": 28,
+      "T": 4,
+      "faces": 81,
+      "max_face_size": 5,
+      "left_ports": 3,
+      "mincut": 28
+    },
+    {
+      "L": 28,
+      "T": 5,
+      "faces": 95,
+      "max_face_size": 5,
+      "left_ports": 4,
+      "mincut": 28
+    },
+    {
+      "L": 28,
+      "T": 28,
+      "faces": 405,
+      "max_face_size": 5,
+      "left_ports": 15,
+      "mincut": 28
+    },
+    {
+      "L": 28,
+      "T": 29,
+      "faces": 419,
+      "max_face_size": 5,
+      "left_ports": 16,
+      "mincut": 28
+    },
+    {
+      "L": 28,
+      "T": 84,
+      "faces": 1161,
+      "max_face_size": 5,
+      "left_ports": 43,
+      "mincut": 28
+    },
+    {
+      "L": 30,
+      "T": 2,
+      "faces": 58,
+      "max_face_size": 5,
+      "left_ports": 2,
+      "mincut": 30
+    },
+    {
+      "L": 30,
+      "T": 3,
+      "faces": 73,
+      "max_face_size": 5,
+      "left_ports": 3,
+      "mincut": 30
+    },
+    {
+      "L": 30,
+      "T": 4,
+      "faces": 87,
+      "max_face_size": 5,
+      "left_ports": 3,
+      "mincut": 30
+    },
+    {
+      "L": 30,
+      "T": 5,
+      "faces": 102,
+      "max_face_size": 5,
+      "left_ports": 4,
+      "mincut": 30
+    },
+    {
+      "L": 30,
+      "T": 30,
+      "faces": 464,
+      "max_face_size": 5,
+      "left_ports": 16,
+      "mincut": 30
+    },
+    {
+      "L": 30,
+      "T": 31,
+      "faces": 479,
+      "max_face_size": 5,
+      "left_ports": 17,
+      "mincut": 30
+    },
+    {
+      "L": 30,
+      "T": 90,
+      "faces": 1334,
+      "max_face_size": 5,
+      "left_ports": 46,
+      "mincut": 30
+    },
+    {
+      "L": 32,
+      "T": 2,
+      "faces": 62,
+      "max_face_size": 5,
+      "left_ports": 2,
+      "mincut": 32
+    },
+    {
+      "L": 32,
+      "T": 3,
+      "faces": 78,
+      "max_face_size": 5,
+      "left_ports": 3,
+      "mincut": 32
+    },
+    {
+      "L": 32,
+      "T": 4,
+      "faces": 93,
+      "max_face_size": 5,
+      "left_ports": 3,
+      "mincut": 32
+    },
+    {
+      "L": 32,
+      "T": 5,
+      "faces": 109,
+      "max_face_size": 5,
+      "left_ports": 4,
+      "mincut": 32
+    },
+    {
+      "L": 32,
+      "T": 32,
+      "faces": 527,
+      "max_face_size": 5,
+      "left_ports": 17,
+      "mincut": 32
+    },
+    {
+      "L": 32,
+      "T": 33,
+      "faces": 543,
+      "max_face_size": 5,
+      "left_ports": 18,
+      "mincut": 32
+    },
+    {
+      "L": 32,
+      "T": 96,
+      "faces": 1519,
+      "max_face_size": 5,
+      "left_ports": 49,
+      "mincut": 32
+    },
+    {
+      "L": 34,
+      "T": 2,
+      "faces": 66,
+      "max_face_size": 5,
+      "left_ports": 2,
+      "mincut": 34
+    },
+    {
+      "L": 34,
+      "T": 3,
+      "faces": 83,
+      "max_face_size": 5,
+      "left_ports": 3,
+      "mincut": 34
+    },
+    {
+      "L": 34,
+      "T": 4,
+      "faces": 99,
+      "max_face_size": 5,
+      "left_ports": 3,
+      "mincut": 34
+    },
+    {
+      "L": 34,
+      "T": 5,
+      "faces": 116,
+      "max_face_size": 5,
+      "left_ports": 4,
+      "mincut": 34
+    },
+    {
+      "L": 34,
+      "T": 34,
+      "faces": 594,
+      "max_face_size": 5,
+      "left_ports": 18,
+      "mincut": 34
+    },
+    {
+      "L": 34,
+      "T": 35,
+      "faces": 611,
+      "max_face_size": 5,
+      "left_ports": 19,
+      "mincut": 34
+    },
+    {
+      "L": 34,
+      "T": 102,
+      "faces": 1716,
+      "max_face_size": 5,
+      "left_ports": 52,
+      "mincut": 34
+    },
+    {
+      "L": 36,
+      "T": 2,
+      "faces": 70,
+      "max_face_size": 5,
+      "left_ports": 2,
+      "mincut": 36
+    },
+    {
+      "L": 36,
+      "T": 3,
+      "faces": 88,
+      "max_face_size": 5,
+      "left_ports": 3,
+      "mincut": 36
+    },
+    {
+      "L": 36,
+      "T": 4,
+      "faces": 105,
+      "max_face_size": 5,
+      "left_ports": 3,
+      "mincut": 36
+    },
+    {
+      "L": 36,
+      "T": 5,
+      "faces": 123,
+      "max_face_size": 5,
+      "left_ports": 4,
+      "mincut": 36
+    },
+    {
+      "L": 36,
+      "T": 36,
+      "faces": 665,
+      "max_face_size": 5,
+      "left_ports": 19,
+      "mincut": 36
+    },
+    {
+      "L": 36,
+      "T": 37,
+      "faces": 683,
+      "max_face_size": 5,
+      "left_ports": 20,
+      "mincut": 36
+    },
+    {
+      "L": 36,
+      "T": 108,
+      "faces": 1925,
+      "max_face_size": 5,
+      "left_ports": 55,
+      "mincut": 36
+    },
+    {
+      "L": 38,
+      "T": 2,
+      "faces": 74,
+      "max_face_size": 5,
+      "left_ports": 2,
+      "mincut": 38
+    },
+    {
+      "L": 38,
+      "T": 3,
+      "faces": 93,
+      "max_face_size": 5,
+      "left_ports": 3,
+      "mincut": 38
+    },
+    {
+      "L": 38,
+      "T": 4,
+      "faces": 111,
+      "max_face_size": 5,
+      "left_ports": 3,
+      "mincut": 38
+    },
+    {
+      "L": 38,
+      "T": 5,
+      "faces": 130,
+      "max_face_size": 5,
+      "left_ports": 4,
+      "mincut": 38
+    },
+    {
+      "L": 38,
+      "T": 38,
+      "faces": 740,
+      "max_face_size": 5,
+      "left_ports": 20,
+      "mincut": 38
+    },
+    {
+      "L": 38,
+      "T": 39,
+      "faces": 759,
+      "max_face_size": 5,
+      "left_ports": 21,
+      "mincut": 38
+    },
+    {
+      "L": 38,
+      "T": 114,
+      "faces": 2146,
+      "max_face_size": 5,
+      "left_ports": 58,
+      "mincut": 38
+    },
+    {
+      "L": 40,
+      "T": 2,
+      "faces": 78,
+      "max_face_size": 5,
+      "left_ports": 2,
+      "mincut": 40
+    },
+    {
+      "L": 40,
+      "T": 3,
+      "faces": 98,
+      "max_face_size": 5,
+      "left_ports": 3,
+      "mincut": 40
+    },
+    {
+      "L": 40,
+      "T": 4,
+      "faces": 117,
+      "max_face_size": 5,
+      "left_ports": 3,
+      "mincut": 40
+    },
+    {
+      "L": 40,
+      "T": 5,
+      "faces": 137,
+      "max_face_size": 5,
+      "left_ports": 4,
+      "mincut": 40
+    },
+    {
+      "L": 40,
+      "T": 40,
+      "faces": 819,
+      "max_face_size": 5,
+      "left_ports": 21,
+      "mincut": 40
+    },
+    {
+      "L": 40,
+      "T": 41,
+      "faces": 839,
+      "max_face_size": 5,
+      "left_ports": 22,
+      "mincut": 40
+    },
+    {
+      "L": 40,
+      "T": 120,
+      "faces": 2379,
+      "max_face_size": 5,
+      "left_ports": 61,
+      "mincut": 40
+    }
+  ]
+}

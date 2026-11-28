@@ -1,0 +1,17 @@
+Creator:         Exact graph construction and AI-assisted figure production
+Producer:        Matplotlib pdf backend v3.10.8
+CreationDate:    Fri Nov 27 12:31:35 2026 PST
+Custom Metadata: no
+Metadata Stream: no
+Tagged:          no
+UserProperties:  no
+Suspects:        no
+Form:            none
+JavaScript:      no
+Pages:           1
+Encrypted:       no
+Page size:       511.2 x 216 pts
+Page rot:        0
+File size:       31006 bytes
+Optimized:       no
+PDF version:     1.4

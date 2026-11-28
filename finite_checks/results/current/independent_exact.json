@@ -1,0 +1,131 @@
+{
+  "description": "Independent finite certificates for the shared decoupling proof.\nNo code from the submitted checks is imported.  All substantive comparisons\nuse integers, fractions, or symbolic identities; there is no Monte Carlo.",
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "sympy": "1.14.0",
+  "choi": [
+    {
+      "D": 2,
+      "matrix_unit_pair_checks": 256,
+      "projection_dimension": 16,
+      "projection_rank": 9,
+      "squared_operator_norm": "4/3",
+      "symmetric_scaled_projection_identity": true
+    },
+    {
+      "D": 3,
+      "matrix_unit_pair_checks": 6561,
+      "projection_dimension": 81,
+      "projection_rank": 64,
+      "squared_operator_norm": "9/8",
+      "symmetric_scaled_projection_identity": true
+    },
+    {
+      "D": 4,
+      "matrix_unit_pair_checks": 65536,
+      "projection_dimension": 256,
+      "projection_rank": 225,
+      "squared_operator_norm": "16/15",
+      "symmetric_scaled_projection_identity": true
+    },
+    {
+      "D": 5,
+      "matrix_unit_pair_checks": 390625,
+      "projection_dimension": 625,
+      "projection_rank": 576,
+      "squared_operator_norm": "25/24",
+      "symmetric_scaled_projection_identity": true
+    }
+  ],
+  "compression": {
+    "alpha": "r*(a*r - 1)/(a*(a - 1)*(a + 1))",
+    "beta": "-r*(-a + r)/(a*(a - 1)*(a + 1))",
+    "centered_squared_norm_coefficient": "a**2*(r - 1)*(r + 1)/(r**2*(a - 1)*(a + 1))",
+    "one_minus_coefficient": "-(-a + r)*(a + r)/(r**2*(a - 1)*(a + 1))",
+    "symbolic_identity": true
+  },
+  "cylinders": [
+    {
+      "grid": [
+        3,
+        3
+      ],
+      "triangulation": "forward",
+      "free_spin_count": 6,
+      "spin_assignments": 64,
+      "anchored_cylinders": 11,
+      "largest_number_of_unconstrained_spins": 5,
+      "partition_and_cut_and_two_no_edge_conditions": true
+    },
+    {
+      "grid": [
+        3,
+        3
+      ],
+      "triangulation": "alternating",
+      "free_spin_count": 6,
+      "spin_assignments": 64,
+      "anchored_cylinders": 12,
+      "largest_number_of_unconstrained_spins": 4,
+      "partition_and_cut_and_two_no_edge_conditions": true
+    },
+    {
+      "grid": [
+        4,
+        4
+      ],
+      "triangulation": "forward",
+      "free_spin_count": 12,
+      "spin_assignments": 4096,
+      "anchored_cylinders": 108,
+      "largest_number_of_unconstrained_spins": 10,
+      "partition_and_cut_and_two_no_edge_conditions": true
+    },
+    {
+      "grid": [
+        4,
+        4
+      ],
+      "triangulation": "alternating",
+      "free_spin_count": 12,
+      "spin_assignments": 4096,
+      "anchored_cylinders": 102,
+      "largest_number_of_unconstrained_spins": 10,
+      "partition_and_cut_and_two_no_edge_conditions": true
+    },
+    {
+      "grid": [
+        5,
+        4
+      ],
+      "triangulation": "forward",
+      "free_spin_count": 15,
+      "spin_assignments": 32768,
+      "anchored_cylinders": 394,
+      "largest_number_of_unconstrained_spins": 13,
+      "partition_and_cut_and_two_no_edge_conditions": true
+    },
+    {
+      "grid": [
+        5,
+        4
+      ],
+      "triangulation": "alternating",
+      "free_spin_count": 15,
+      "spin_assignments": 32768,
+      "anchored_cylinders": 348,
+      "largest_number_of_unconstrained_spins": 12,
+      "partition_and_cut_and_two_no_edge_conditions": true
+    }
+  ],
+  "conditional_purity": {
+    "resource_edges": 6,
+    "nonzero_input_amplitudes": 64,
+    "rank_one_measurement_outcomes": 8,
+    "conditional_cut_purity": "113569/390625",
+    "all_conditioned_R_marginals_equal_original": true,
+    "all_conditional_purities_equal_cut_purity": true,
+    "outcome_density_normalization": true
+  },
+  "elapsed_seconds": 2.677
+}

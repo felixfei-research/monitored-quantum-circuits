@@ -1,0 +1,8 @@
+$ lake --wfail build
+✔ [2793/2797] Built Research.QuantumOrderedSpectrum (3.0s)
+✔ [2794/2797] Built Research.QuantumRenyiEntropy (3.0s)
+✔ [2795/2797] Built Research.QuantumPRLRenyi (3.6s)
+✔ [2796/2797] Built Research (2.3s)
+Build completed successfully (2797 jobs).
+
+EXIT_CODE=0
