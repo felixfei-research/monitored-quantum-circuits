@@ -3,7 +3,7 @@ message: "Please cite the preprint when using these materials."
 type: software
 title: "Spectral Volume Laws and Exponentially Long Quantum Memory in Monitored Random Circuits"
 version: "1.0.0"
-repository-code: "https://github.com/ff-fdt/monitored-quantum-circuits"
+repository-code: "https://github.com/felixfei-research/monitored-quantum-circuits"
 authors:
   - family-names: "Fei"
     given-names: "Felix Dongting"

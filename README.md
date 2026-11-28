@@ -8,10 +8,6 @@
 
 Felix Dongting Fei: Conceptualization, methodology, validation, supervision, project administration, and writing–review and editing. The author selected the research problems, formulated the scientific objectives and strategy, set the verification criteria, directed the investigation and its extension from entanglement to quantum memory and purification, reviewed the results, and integrated and revised the manuscript.
 
-## AI disclosure
-
-I used OpenAI ChatGPT (GPT-6 Astra Pro) for literature analysis, proof development and checking, Lean formalization, computational code, and manuscript preparation. I directed the research and reviewed and revised the manuscript. Lean 4 verified the Haar principal theorems.
-
 ## Reproduction
 
 Install Lean via elan. The toolchain is pinned in `lean/lean-toolchain` and dependency commits in `lean/lake-manifest.json`. Run in a fresh checkout:
