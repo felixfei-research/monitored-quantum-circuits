@@ -10,6 +10,8 @@ authors:
     orcid: "https://orcid.org/0009-0000-8891-7101"
 preferred-citation:
   type: unpublished
+  doi: "10.5281/zenodo.24681519"
+  url: "https://zenodo.org/records/24681519"
   title: "Spectral Volume Laws and Exponentially Long Quantum Memory in Monitored Random Circuits"
   year: 2026
   authors:
